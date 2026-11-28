@@ -58755,6 +58755,94 @@
       "run_id": "46097397939",
       "workflow_attempt_id": "46097397939:1",
       "stage_code": "resolved_sent"
+    },
+    "117694939618513531": {
+      "post_id": "117694939618513531",
+      "created_at": "2026-11-28T16:10:57.361Z",
+      "source": "cnn_historical_archive",
+      "delivery_state": "pending",
+      "claimed_at": null,
+      "resolved_at": null,
+      "run_id": "46175636374",
+      "workflow_attempt_id": "46175636374:1",
+      "stage_code": "captured_pending"
+    },
+    "117694516326406752": {
+      "post_id": "117694516326406752",
+      "created_at": "2026-11-28T14:23:18.436Z",
+      "source": "cnn_historical_archive",
+      "delivery_state": "pending",
+      "claimed_at": null,
+      "resolved_at": null,
+      "run_id": "46175636374",
+      "workflow_attempt_id": "46175636374:1",
+      "stage_code": "captured_pending"
+    },
+    "117694513456592425": {
+      "post_id": "117694513456592425",
+      "created_at": "2026-11-28T14:22:34.647Z",
+      "source": "cnn_historical_archive",
+      "delivery_state": "pending",
+      "claimed_at": null,
+      "resolved_at": null,
+      "run_id": "46175636374",
+      "workflow_attempt_id": "46175636374:1",
+      "stage_code": "captured_pending"
+    },
+    "117694512456318511": {
+      "post_id": "117694512456318511",
+      "created_at": "2026-11-28T14:22:19.383Z",
+      "source": "cnn_historical_archive",
+      "delivery_state": "pending",
+      "claimed_at": null,
+      "resolved_at": null,
+      "run_id": "46175636374",
+      "workflow_attempt_id": "46175636374:1",
+      "stage_code": "captured_pending"
+    },
+    "117694511762025684": {
+      "post_id": "117694511762025684",
+      "created_at": "2026-11-28T14:22:08.790Z",
+      "source": "cnn_historical_archive",
+      "delivery_state": "pending",
+      "claimed_at": null,
+      "resolved_at": null,
+      "run_id": "46175636374",
+      "workflow_attempt_id": "46175636374:1",
+      "stage_code": "captured_pending"
+    },
+    "117694511154957605": {
+      "post_id": "117694511154957605",
+      "created_at": "2026-11-28T14:21:59.526Z",
+      "source": "cnn_historical_archive",
+      "delivery_state": "pending",
+      "claimed_at": null,
+      "resolved_at": null,
+      "run_id": "46175636374",
+      "workflow_attempt_id": "46175636374:1",
+      "stage_code": "captured_pending"
+    },
+    "117694509901988603": {
+      "post_id": "117694509901988603",
+      "created_at": "2026-11-28T14:21:40.408Z",
+      "source": "cnn_historical_archive",
+      "delivery_state": "pending",
+      "claimed_at": null,
+      "resolved_at": null,
+      "run_id": "46175636374",
+      "workflow_attempt_id": "46175636374:1",
+      "stage_code": "captured_pending"
+    },
+    "117694508415090547": {
+      "post_id": "117694508415090547",
+      "created_at": "2026-11-28T14:21:17.720Z",
+      "source": "cnn_historical_archive",
+      "delivery_state": "pending",
+      "claimed_at": null,
+      "resolved_at": null,
+      "run_id": "46175636374",
+      "workflow_attempt_id": "46175636374:1",
+      "stage_code": "captured_pending"
     }
   }
 }
