@@ -91137,5 +91137,145 @@
       "tier2": {}
     },
     "captured_at": "2026-11-29T21:08:10.458674+00:00"
+  },
+  "117702575181583112": {
+    "id": "117702575181583112",
+    "created_at": "2026-11-30T00:32:46.808Z",
+    "url": "https://truthsocial.com/@realDonaldTrump/117702575181583112",
+    "text": "RT: https://truthsocial.com/users/realDonaldTrump/statuses/117702573890047408",
+    "activity_type": "post",
+    "source": "cnn_historical_archive",
+    "original_account": null,
+    "media_count": 0,
+    "tier": "tier3",
+    "matched_keywords": {
+      "tier1": {},
+      "tier2": {}
+    },
+    "captured_at": "2026-11-30T02:40:39.642507+00:00"
+  },
+  "117702573890047408": {
+    "id": "117702573890047408",
+    "created_at": "2026-11-30T00:32:27.100Z",
+    "url": "https://truthsocial.com/@realDonaldTrump/117702573890047408",
+    "text": "",
+    "activity_type": "post",
+    "source": "cnn_historical_archive",
+    "original_account": null,
+    "media_count": 0,
+    "tier": "tier3",
+    "matched_keywords": {
+      "tier1": {},
+      "tier2": {}
+    },
+    "captured_at": "2026-11-30T02:40:39.642544+00:00"
+  },
+  "117702463496782898": {
+    "id": "117702463496782898",
+    "created_at": "2026-11-30T00:04:22.633Z",
+    "url": "https://truthsocial.com/@realDonaldTrump/117702463496782898",
+    "text": "RT: https://truthsocial.com/users/realDonaldTrump/statuses/117702462673152629",
+    "activity_type": "post",
+    "source": "cnn_historical_archive",
+    "original_account": null,
+    "media_count": 0,
+    "tier": "tier3",
+    "matched_keywords": {
+      "tier1": {},
+      "tier2": {}
+    },
+    "captured_at": "2026-11-30T02:40:39.642668+00:00"
+  },
+  "117702462673152629": {
+    "id": "117702462673152629",
+    "created_at": "2026-11-30T00:04:10.065Z",
+    "url": "https://truthsocial.com/@realDonaldTrump/117702462673152629",
+    "text": "",
+    "activity_type": "post",
+    "source": "cnn_historical_archive",
+    "original_account": null,
+    "media_count": 0,
+    "tier": "tier3",
+    "matched_keywords": {
+      "tier1": {},
+      "tier2": {}
+    },
+    "captured_at": "2026-11-30T02:40:39.642689+00:00"
+  },
+  "117702280384393481": {
+    "id": "117702280384393481",
+    "created_at": "2026-11-29T23:17:48.560Z",
+    "url": "https://truthsocial.com/@realDonaldTrump/117702280384393481",
+    "text": "RT: https://truthsocial.com/users/realDonaldTrump/statuses/117702279516990043",
+    "activity_type": "post",
+    "source": "cnn_historical_archive",
+    "original_account": null,
+    "media_count": 0,
+    "tier": "tier3",
+    "matched_keywords": {
+      "tier1": {},
+      "tier2": {}
+    },
+    "captured_at": "2026-11-30T02:40:39.642802+00:00"
+  },
+  "117702279516990043": {
+    "id": "117702279516990043",
+    "created_at": "2026-11-29T23:17:35.324Z",
+    "url": "https://truthsocial.com/@realDonaldTrump/117702279516990043",
+    "text": "",
+    "activity_type": "post",
+    "source": "cnn_historical_archive",
+    "original_account": null,
+    "media_count": 0,
+    "tier": "tier3",
+    "matched_keywords": {
+      "tier1": {},
+      "tier2": {}
+    },
+    "captured_at": "2026-11-30T02:40:39.642821+00:00"
+  },
+  "117702244174982571": {
+    "id": "117702244174982571",
+    "created_at": "2026-11-29T23:08:36.047Z",
+    "url": "https://truthsocial.com/@realDonaldTrump/117702244174982571",
+    "text": "Judge rules Trump's defamation case against New York Times, Penguin Random House may proceed: https://thehill.com/media/6231675-trump-ny-times-lawsuit-proceeds/",
+    "activity_type": "post",
+    "source": "cnn_historical_archive",
+    "original_account": null,
+    "media_count": 0,
+    "tier": "tier2",
+    "matched_keywords": {
+      "tier1": {},
+      "tier2": {
+        "tech_broad": [
+          "AI"
+        ]
+      }
+    },
+    "captured_at": "2026-11-30T02:40:39.642937+00:00"
+  },
+  "117701811795631185": {
+    "id": "117701811795631185",
+    "created_at": "2026-11-29T21:18:38.463Z",
+    "url": "https://truthsocial.com/@realDonaldTrump/117701811795631185",
+    "text": "RT @SchoenlawIranian currency is plummeting - now 3 million Rial per U.S. Dollar.  The blockade and sanctions imposed by President Trump are working!!!  It takes time to undo all the damage done by the fools' deals Presidents Obama and Biden made over many years!!!  The fear now is that the result of the midterms sends us back to a place of weakness, rather than supporting continued pressure on the terrorist Iranian regime!!! @realDonaldTrump",
+    "activity_type": "post",
+    "source": "cnn_historical_archive",
+    "original_account": null,
+    "media_count": 0,
+    "tier": "tier1",
+    "matched_keywords": {
+      "tier1": {
+        "currency": [
+          "dollar"
+        ]
+      },
+      "tier2": {
+        "trade_general": [
+          "deal"
+        ]
+      }
+    },
+    "captured_at": "2026-11-30T02:40:39.643075+00:00"
   }
 }
