@@ -1,9 +1,4 @@
 {
-  "2026-11-21": {
-    "us_premarket": true,
-    "us_midday": true,
-    "us_eod": true
-  },
   "2026-11-23": {
     "tw_open": true
   },
@@ -40,5 +35,8 @@
     "us_premarket": true,
     "us_midday": true,
     "us_eod": true
+  },
+  "2026-11-30": {
+    "tw_open": true
   }
 }
