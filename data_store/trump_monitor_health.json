@@ -1,7 +1,7 @@
 {
   "status": "healthy",
   "source": "cnn_historical_archive",
-  "latest_post_at": "2026-11-29T17:25:44.394000+00:00",
+  "latest_post_at": "2026-11-30T00:32:46.808000+00:00",
   "attempts": [
     {
       "status": "unavailable",
@@ -14,15 +14,15 @@
     },
     {
       "source": "cnn_historical_archive",
-      "raw_count": 38230,
+      "raw_count": 38238,
       "returned_count": 1000,
       "source_limit": 1000,
       "status": "healthy",
-      "latest_post_at": "2026-11-29T17:25:44.394000+00:00",
+      "latest_post_at": "2026-11-30T00:32:46.808000+00:00",
       "error": null
     }
   ],
-  "source_raw_count": 38230,
+  "source_raw_count": 38238,
   "source_returned_count": 1000,
   "source_limit": 1000,
   "source_window_bounded": true,
@@ -30,12 +30,12 @@
   "initial_backfill_hours": 24,
   "eligible_count": 1000,
   "timestamp_missing_count": 0,
-  "new_count": 1,
-  "archived_count": 1,
-  "delivered_count": 1,
+  "new_count": 8,
+  "archived_count": 8,
+  "delivered_count": 8,
   "delivery_status": "delivery_ambiguous",
   "delivery_requires_all_recipients": true,
-  "checked_at": "2026-11-29T21:08:29.690532+00:00",
+  "checked_at": "2026-11-30T02:41:30.164787+00:00",
   "capture_policy": "all_posts_replies_retruths_after_capture_checkpoint",
   "keyword_policy": "tier_is_metadata_and_notification_urgency_only",
   "source_completeness_verified": false,
@@ -58,10 +58,10 @@
   "delivery_failed_backlog_count": 0,
   "delivery_archive_missing_failed_count": 0,
   "delivery_ledger_counts": {
-    "ambiguous": 0,
-    "sent": 5532,
     "claimed": 13,
+    "ambiguous": 0,
     "failed": 0,
-    "pending": 0
+    "pending": 0,
+    "sent": 5540
   }
 }
