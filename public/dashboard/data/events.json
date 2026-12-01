@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T03:38:12.076620+08:00",
+  "generated_at": "2026-12-01T19:59:07.905157+08:00",
   "source_files": [
     "alerts_log.csv",
     "earnings_calendar.json"
@@ -8,78 +8,6 @@
   "data": {
     "alerts": [],
     "earnings_calendar": [
-      {
-        "symbol": "MELI",
-        "earnings_date": "2026-11-04"
-      },
-      {
-        "symbol": "UUUU",
-        "earnings_date": "2026-11-04"
-      },
-      {
-        "symbol": "SO",
-        "earnings_date": "2026-11-05"
-      },
-      {
-        "symbol": "SMR",
-        "earnings_date": "2026-11-05"
-      },
-      {
-        "symbol": "EOSE",
-        "earnings_date": "2026-11-05"
-      },
-      {
-        "symbol": "TMDX",
-        "earnings_date": "2026-11-05"
-      },
-      {
-        "symbol": "MP",
-        "earnings_date": "2026-11-05"
-      },
-      {
-        "symbol": "VST",
-        "earnings_date": "2026-11-06"
-      },
-      {
-        "symbol": "OKLO",
-        "earnings_date": "2026-11-06"
-      },
-      {
-        "symbol": "CEG",
-        "earnings_date": "2026-11-09"
-      },
-      {
-        "symbol": "ASTS",
-        "earnings_date": "2026-11-09"
-      },
-      {
-        "symbol": "RKLB",
-        "earnings_date": "2026-11-09"
-      },
-      {
-        "symbol": "USAR",
-        "earnings_date": "2026-11-09"
-      },
-      {
-        "symbol": "CRWV",
-        "earnings_date": "2026-11-10"
-      },
-      {
-        "symbol": "ONDS",
-        "earnings_date": "2026-11-12"
-      },
-      {
-        "symbol": "UAMY",
-        "earnings_date": "2026-11-12"
-      },
-      {
-        "symbol": "NVDA",
-        "earnings_date": "2026-11-17"
-      },
-      {
-        "symbol": "CRWD",
-        "earnings_date": "2026-11-23"
-      },
       {
         "symbol": "NNE",
         "earnings_date": "2026-11-30"
@@ -289,6 +217,10 @@
         "earnings_date": "2027-02-10"
       },
       {
+        "symbol": "SNDK",
+        "earnings_date": "2027-02-10"
+      },
+      {
         "symbol": "LEU",
         "earnings_date": "2027-02-10"
       },
@@ -305,16 +237,84 @@
         "earnings_date": "2027-02-12"
       },
       {
-        "symbol": "SNDK",
-        "earnings_date": "2027-02-15"
-      },
-      {
         "symbol": "WMT",
         "earnings_date": "2027-02-18"
       },
       {
         "symbol": "KTOS",
         "earnings_date": "2027-02-23"
+      },
+      {
+        "symbol": "NVDA",
+        "earnings_date": "2027-02-24"
+      },
+      {
+        "symbol": "CEG",
+        "earnings_date": "2027-02-24"
+      },
+      {
+        "symbol": "VST",
+        "earnings_date": "2027-02-25"
+      },
+      {
+        "symbol": "SO",
+        "earnings_date": "2027-02-25"
+      },
+      {
+        "symbol": "MELI",
+        "earnings_date": "2027-02-25"
+      },
+      {
+        "symbol": "SMR",
+        "earnings_date": "2027-02-25"
+      },
+      {
+        "symbol": "EOSE",
+        "earnings_date": "2027-02-25"
+      },
+      {
+        "symbol": "RKLB",
+        "earnings_date": "2027-02-25"
+      },
+      {
+        "symbol": "CRWV",
+        "earnings_date": "2027-02-25"
+      },
+      {
+        "symbol": "MP",
+        "earnings_date": "2027-02-25"
+      },
+      {
+        "symbol": "UUUU",
+        "earnings_date": "2027-02-25"
+      },
+      {
+        "symbol": "ASTS",
+        "earnings_date": "2027-03-01"
+      },
+      {
+        "symbol": "TMDX",
+        "earnings_date": "2027-03-01"
+      },
+      {
+        "symbol": "CRWD",
+        "earnings_date": "2027-03-02"
+      },
+      {
+        "symbol": "OKLO",
+        "earnings_date": "2027-03-16"
+      },
+      {
+        "symbol": "ONDS",
+        "earnings_date": "2027-03-22"
+      },
+      {
+        "symbol": "UAMY",
+        "earnings_date": "2027-03-25"
+      },
+      {
+        "symbol": "USAR",
+        "earnings_date": "2027-03-29"
       }
     ]
   }
