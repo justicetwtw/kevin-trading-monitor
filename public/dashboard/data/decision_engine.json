@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T03:19:40.889368+00:00",
+  "generated_at": "2026-12-02T18:22:05.296735+00:00",
   "readiness_counts": {
     "not_decision_grade": 3,
     "re_underwrite": 1
@@ -20,13 +20,13 @@
       "screen_action_band": null,
       "market_context": {
         "status": "healthy",
-        "current_price": 690.460022,
-        "as_of": "2026-11-30T00:00:00-05:00",
-        "return_1m": -0.260963,
-        "return_3m": -0.279818,
-        "return_6m": -0.333211,
-        "pct_from_52w_high": -0.449833,
-        "realized_vol_20d": 1.391645,
+        "current_price": 737.244995,
+        "as_of": "2026-12-02T00:00:00-05:00",
+        "return_1m": -0.115578,
+        "return_3m": -0.228888,
+        "return_6m": -0.317094,
+        "pct_from_52w_high": -0.412554,
+        "realized_vol_20d": 1.395571,
         "source": "yfinance_delayed_public_market_data"
       },
       "scenario": null,
@@ -54,8 +54,8 @@
         "defined_risk_options"
       ],
       "options_status": "ok",
-      "ivr": 0.0,
-      "ivp": 0.0,
+      "ivr": 66.4,
+      "ivp": 44.4,
       "regime": "neutral",
       "missing_inputs": [
         "catalyst_not_future",
@@ -83,13 +83,13 @@
       "screen_action_band": null,
       "market_context": {
         "status": "healthy",
-        "current_price": 152.550003,
-        "as_of": "2026-11-30T00:00:00-05:00",
-        "return_1m": -0.286015,
-        "return_3m": -0.309041,
-        "return_6m": -0.320066,
-        "pct_from_52w_high": -0.373177,
-        "realized_vol_20d": 1.38187,
+        "current_price": 151.880005,
+        "as_of": "2026-12-02T00:00:00-05:00",
+        "return_1m": -0.248342,
+        "return_3m": -0.323203,
+        "return_6m": -0.292759,
+        "pct_from_52w_high": -0.37593,
+        "realized_vol_20d": 1.385011,
         "source": "yfinance_delayed_public_market_data"
       },
       "scenario": null,
@@ -113,8 +113,8 @@
         "defined_risk_options"
       ],
       "options_status": "ok",
-      "ivr": 0.0,
-      "ivp": 0.0,
+      "ivr": 66.8,
+      "ivp": 88.7,
       "regime": "neutral",
       "missing_inputs": [
         "catalyst_not_future",
@@ -142,13 +142,13 @@
       "screen_action_band": null,
       "market_context": {
         "status": "healthy",
-        "current_price": 550.73999,
-        "as_of": "2026-11-30T00:00:00-05:00",
-        "return_1m": -0.401064,
-        "return_3m": -0.39794,
-        "return_6m": -0.391448,
-        "pct_from_52w_high": -0.518163,
-        "realized_vol_20d": 1.563905,
+        "current_price": 589.369995,
+        "as_of": "2026-12-02T00:00:00-05:00",
+        "return_1m": -0.138852,
+        "return_3m": -0.323015,
+        "return_6m": -0.371674,
+        "pct_from_52w_high": -0.484366,
+        "realized_vol_20d": 1.447564,
         "source": "yfinance_delayed_public_market_data"
       },
       "scenario": null,
@@ -203,14 +203,14 @@
       "screen_coverage": null,
       "screen_action_band": null,
       "market_context": {
-        "status": "unavailable",
-        "current_price": 94.394997,
-        "as_of": "2026-11-19T00:00:00-05:00",
-        "return_1m": null,
-        "return_3m": null,
-        "return_6m": null,
-        "pct_from_52w_high": null,
-        "realized_vol_20d": null,
+        "status": "healthy",
+        "current_price": 89.6605,
+        "as_of": "2026-12-02T00:00:00-05:00",
+        "return_1m": -0.431147,
+        "return_3m": -0.519607,
+        "return_6m": -0.514919,
+        "pct_from_52w_high": -0.695342,
+        "realized_vol_20d": 1.265711,
         "source": "yfinance_delayed_public_market_data"
       },
       "scenario": null,
@@ -243,8 +243,6 @@
         "complete_screen_score_missing",
         "evidence_quality_not_reviewable",
         "evidence_stale_vs_market",
-        "market_context_stale",
-        "market_context_unhealthy",
         "scenario_missing",
         "threshold_origin_unapproved",
         "watchlist_coverage_missing"
@@ -328,10 +326,10 @@
   },
   "portfolio_decision_risk": {},
   "market_context_health": {
-    "status": "degraded",
+    "status": "healthy",
     "stale": false,
-    "generated_at": "2026-12-01T10:58:15.649739+00:00",
-    "unavailable_count": 1,
+    "generated_at": "2026-12-02T17:34:31.116588+00:00",
+    "unavailable_count": 0,
     "partial_count": 0,
     "contract": "market_context_only_not_valuation_or_trade_instruction"
   },

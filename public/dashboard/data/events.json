@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T11:19:40.169570+08:00",
+  "generated_at": "2026-12-03T02:22:04.308886+08:00",
   "source_files": [
     "alerts_log.csv",
     "earnings_calendar.json"
@@ -8,14 +8,6 @@
   "data": {
     "alerts": [],
     "earnings_calendar": [
-      {
-        "symbol": "NNE",
-        "earnings_date": "2026-11-30"
-      },
-      {
-        "symbol": "RBRK",
-        "earnings_date": "2026-11-30"
-      },
       {
         "symbol": "MRVL",
         "earnings_date": "2026-12-01"
@@ -237,6 +229,10 @@
         "earnings_date": "2027-02-12"
       },
       {
+        "symbol": "NNE",
+        "earnings_date": "2027-02-15"
+      },
+      {
         "symbol": "WMT",
         "earnings_date": "2027-02-18"
       },
@@ -299,6 +295,10 @@
       {
         "symbol": "CRWD",
         "earnings_date": "2027-03-02"
+      },
+      {
+        "symbol": "RBRK",
+        "earnings_date": "2027-03-11"
       },
       {
         "symbol": "OKLO",
