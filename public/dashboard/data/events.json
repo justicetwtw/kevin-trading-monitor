@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T16:02:07.457512+08:00",
+  "generated_at": "2026-12-04T06:12:10.331333+08:00",
   "source_files": [
     "alerts_log.csv",
     "earnings_calendar.json"
@@ -9,27 +9,11 @@
     "alerts": [],
     "earnings_calendar": [
       {
-        "symbol": "MRVL",
-        "earnings_date": "2026-12-01"
-      },
-      {
-        "symbol": "CRDO",
-        "earnings_date": "2026-12-01"
-      },
-      {
-        "symbol": "CRM",
-        "earnings_date": "2026-12-02"
-      },
-      {
         "symbol": "SNPS",
         "earnings_date": "2026-12-08"
       },
       {
         "symbol": "AVAV",
-        "earnings_date": "2026-12-08"
-      },
-      {
-        "symbol": "UEC",
         "earnings_date": "2026-12-08"
       },
       {
@@ -42,6 +26,10 @@
       },
       {
         "symbol": "COST",
+        "earnings_date": "2026-12-10"
+      },
+      {
+        "symbol": "UEC",
         "earnings_date": "2026-12-10"
       },
       {
@@ -230,7 +218,7 @@
       },
       {
         "symbol": "NNE",
-        "earnings_date": "2027-02-15"
+        "earnings_date": "2027-02-16"
       },
       {
         "symbol": "WMT",
@@ -242,6 +230,10 @@
       },
       {
         "symbol": "NVDA",
+        "earnings_date": "2027-02-24"
+      },
+      {
+        "symbol": "CRM",
         "earnings_date": "2027-02-24"
       },
       {
@@ -295,6 +287,14 @@
       {
         "symbol": "CRWD",
         "earnings_date": "2027-03-02"
+      },
+      {
+        "symbol": "CRDO",
+        "earnings_date": "2027-03-03"
+      },
+      {
+        "symbol": "MRVL",
+        "earnings_date": "2027-03-04"
       },
       {
         "symbol": "RBRK",
