@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T02:22:04.796622+08:00",
+  "generated_at": "2026-12-03T16:02:07.800958+08:00",
   "source_files": [
     "position_snapshot.json",
     "drawdown_history.json",
@@ -65,7 +65,7 @@
         "category": "source_health",
         "symbol": null,
         "title": "Trump monitor health is stale",
-        "detail": "Last verified check is approximately 2.6 hours old."
+        "detail": "Last verified check is approximately 16.3 hours old."
       },
       {
         "severity": "P1",
@@ -111,7 +111,7 @@
       "source": "cnn_historical_archive",
       "latest_post_at": "2026-12-02T15:30:27.878000+00:00",
       "checked_at": "2026-12-02T15:46:57.124652+00:00",
-      "health_age_hours": 2.6,
+      "health_age_hours": 16.3,
       "attempts": [
         {
           "status": "unavailable",
@@ -388,7 +388,7 @@
     ],
     "focus_engine": {
       "schema_version": 1,
-      "generated_at": "2026-12-02T18:22:04.796600+00:00",
+      "generated_at": "2026-12-03T08:02:07.800938+00:00",
       "enabled": false,
       "mode": "shadow",
       "reason": "FOCUS_ENGINE_ENABLED != 1; shadow engine not displayed",
