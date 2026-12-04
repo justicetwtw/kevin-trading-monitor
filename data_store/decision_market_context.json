@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T21:36:23.089919+00:00",
+  "generated_at": "2026-12-04T11:06:04.830772+00:00",
   "status": "healthy",
   "rows": [
     {
@@ -63,12 +63,12 @@
       "current_price": 101.120003,
       "as_of": "2026-12-03T00:00:00-05:00",
       "source": "yfinance_delayed_public_market_data",
-      "sample_count": 243,
-      "return_1m": -0.358442,
-      "return_3m": -0.458208,
-      "return_6m": -0.452921,
+      "sample_count": 251,
+      "return_1m": -0.281895,
+      "return_3m": -0.479765,
+      "return_6m": -0.54028,
       "pct_from_52w_high": -0.656404,
-      "realized_vol_20d": 1.304858,
+      "realized_vol_20d": 1.572995,
       "missing_metrics": [],
       "limitations": [
         "delayed/unofficial market data",
