@@ -59321,12 +59321,12 @@
       "post_id": "117727819363959528",
       "created_at": "2026-12-04T11:32:42.461Z",
       "source": "cnn_historical_archive",
-      "delivery_state": "claimed",
+      "delivery_state": "sent",
       "claimed_at": "2026-12-04T18:00:07.008006+00:00",
-      "resolved_at": null,
+      "resolved_at": "2026-12-04T18:00:10.606793+00:00",
       "run_id": "47392800802",
       "workflow_attempt_id": "47392800802:1",
-      "stage_code": "claimed_before_send"
+      "stage_code": "resolved_sent"
     },
     "117727813560277332": {
       "post_id": "117727813560277332",
