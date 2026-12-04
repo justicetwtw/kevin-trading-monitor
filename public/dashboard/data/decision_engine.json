@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T22:12:11.327529+00:00",
+  "generated_at": "2026-12-04T11:36:41.095027+00:00",
   "readiness_counts": {
     "not_decision_grade": 3,
     "re_underwrite": 1
@@ -54,8 +54,8 @@
         "defined_risk_options"
       ],
       "options_status": "ok",
-      "ivr": 67.3,
-      "ivp": 45.5,
+      "ivr": 0.3,
+      "ivp": 0.7,
       "regime": "neutral",
       "missing_inputs": [
         "catalyst_not_future",
@@ -113,8 +113,8 @@
         "defined_risk_options"
       ],
       "options_status": "ok",
-      "ivr": 67.9,
-      "ivp": 88.8,
+      "ivr": 0.0,
+      "ivp": 0.0,
       "regime": "neutral",
       "missing_inputs": [
         "catalyst_not_future",
@@ -206,11 +206,11 @@
         "status": "healthy",
         "current_price": 101.120003,
         "as_of": "2026-12-03T00:00:00-05:00",
-        "return_1m": -0.358442,
-        "return_3m": -0.458208,
-        "return_6m": -0.452921,
+        "return_1m": -0.281895,
+        "return_3m": -0.479765,
+        "return_6m": -0.54028,
         "pct_from_52w_high": -0.656404,
-        "realized_vol_20d": 1.304858,
+        "realized_vol_20d": 1.572995,
         "source": "yfinance_delayed_public_market_data"
       },
       "scenario": null,
@@ -328,7 +328,7 @@
   "market_context_health": {
     "status": "healthy",
     "stale": false,
-    "generated_at": "2026-12-03T21:36:23.089919+00:00",
+    "generated_at": "2026-12-04T11:06:04.830772+00:00",
     "unavailable_count": 0,
     "partial_count": 0,
     "contract": "market_context_only_not_valuation_or_trade_instruction"
