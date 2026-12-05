@@ -92145,5 +92145,237 @@
       "tier2": {}
     },
     "captured_at": "2026-12-05T17:23:20.183846+00:00"
+  },
+  "117736151830056367": {
+    "id": "117736151830056367",
+    "created_at": "2026-12-05T22:51:45.804Z",
+    "url": "https://truthsocial.com/@realDonaldTrump/117736151830056367",
+    "text": "",
+    "activity_type": "post",
+    "source": "cnn_historical_archive",
+    "original_account": null,
+    "media_count": 0,
+    "tier": "tier3",
+    "matched_keywords": {
+      "tier1": {},
+      "tier2": {}
+    },
+    "captured_at": "2026-12-05T23:19:55.684571+00:00"
+  },
+  "117735968946697810": {
+    "id": "117735968946697810",
+    "created_at": "2026-12-05T22:05:15.225Z",
+    "url": "https://truthsocial.com/@realDonaldTrump/117735968946697810",
+    "text": "",
+    "activity_type": "post",
+    "source": "cnn_historical_archive",
+    "original_account": null,
+    "media_count": 0,
+    "tier": "tier3",
+    "matched_keywords": {
+      "tier1": {},
+      "tier2": {}
+    },
+    "captured_at": "2026-12-05T23:19:55.684613+00:00"
+  },
+  "117735897549301846": {
+    "id": "117735897549301846",
+    "created_at": "2026-12-05T21:47:05.787Z",
+    "url": "https://truthsocial.com/@realDonaldTrump/117735897549301846",
+    "text": "",
+    "activity_type": "post",
+    "source": "cnn_historical_archive",
+    "original_account": null,
+    "media_count": 0,
+    "tier": "tier3",
+    "matched_keywords": {
+      "tier1": {},
+      "tier2": {}
+    },
+    "captured_at": "2026-12-05T23:19:55.684625+00:00"
+  },
+  "117735822548837377": {
+    "id": "117735822548837377",
+    "created_at": "2026-12-05T21:28:01.372Z",
+    "url": "https://truthsocial.com/@realDonaldTrump/117735822548837377",
+    "text": "",
+    "activity_type": "post",
+    "source": "cnn_historical_archive",
+    "original_account": null,
+    "media_count": 0,
+    "tier": "tier3",
+    "matched_keywords": {
+      "tier1": {},
+      "tier2": {}
+    },
+    "captured_at": "2026-12-05T23:19:55.684636+00:00"
+  },
+  "117735801673599326": {
+    "id": "117735801673599326",
+    "created_at": "2026-12-05T21:22:42.841Z",
+    "url": "https://truthsocial.com/@realDonaldTrump/117735801673599326",
+    "text": "",
+    "activity_type": "post",
+    "source": "cnn_historical_archive",
+    "original_account": null,
+    "media_count": 0,
+    "tier": "tier3",
+    "matched_keywords": {
+      "tier1": {},
+      "tier2": {}
+    },
+    "captured_at": "2026-12-05T23:19:55.684645+00:00"
+  },
+  "117735794220559275": {
+    "id": "117735794220559275",
+    "created_at": "2026-12-05T21:20:49.116Z",
+    "url": "https://truthsocial.com/@realDonaldTrump/117735794220559275",
+    "text": "",
+    "activity_type": "post",
+    "source": "cnn_historical_archive",
+    "original_account": null,
+    "media_count": 0,
+    "tier": "tier3",
+    "matched_keywords": {
+      "tier1": {},
+      "tier2": {}
+    },
+    "captured_at": "2026-12-05T23:19:55.684654+00:00"
+  },
+  "117735792581848976": {
+    "id": "117735792581848976",
+    "created_at": "2026-12-05T21:20:24.112Z",
+    "url": "https://truthsocial.com/@realDonaldTrump/117735792581848976",
+    "text": "",
+    "activity_type": "post",
+    "source": "cnn_historical_archive",
+    "original_account": null,
+    "media_count": 0,
+    "tier": "tier3",
+    "matched_keywords": {
+      "tier1": {},
+      "tier2": {}
+    },
+    "captured_at": "2026-12-05T23:19:55.684663+00:00"
+  },
+  "117735742853917269": {
+    "id": "117735742853917269",
+    "created_at": "2026-12-05T21:07:45.323Z",
+    "url": "https://truthsocial.com/@realDonaldTrump/117735742853917269",
+    "text": "",
+    "activity_type": "post",
+    "source": "cnn_historical_archive",
+    "original_account": null,
+    "media_count": 0,
+    "tier": "tier3",
+    "matched_keywords": {
+      "tier1": {},
+      "tier2": {}
+    },
+    "captured_at": "2026-12-05T23:19:55.684674+00:00"
+  },
+  "117735737982099054": {
+    "id": "117735737982099054",
+    "created_at": "2026-12-05T21:06:30.986Z",
+    "url": "https://truthsocial.com/@realDonaldTrump/117735737982099054",
+    "text": "",
+    "activity_type": "post",
+    "source": "cnn_historical_archive",
+    "original_account": null,
+    "media_count": 0,
+    "tier": "tier3",
+    "matched_keywords": {
+      "tier1": {},
+      "tier2": {}
+    },
+    "captured_at": "2026-12-05T23:19:55.684683+00:00"
+  },
+  "117735733257624851": {
+    "id": "117735733257624851",
+    "created_at": "2026-12-05T21:05:18.895Z",
+    "url": "https://truthsocial.com/@realDonaldTrump/117735733257624851",
+    "text": "",
+    "activity_type": "post",
+    "source": "cnn_historical_archive",
+    "original_account": null,
+    "media_count": 0,
+    "tier": "tier3",
+    "matched_keywords": {
+      "tier1": {},
+      "tier2": {}
+    },
+    "captured_at": "2026-12-05T23:19:55.684693+00:00"
+  },
+  "117735732605160420": {
+    "id": "117735732605160420",
+    "created_at": "2026-12-05T21:05:08.941Z",
+    "url": "https://truthsocial.com/@realDonaldTrump/117735732605160420",
+    "text": "",
+    "activity_type": "post",
+    "source": "cnn_historical_archive",
+    "original_account": null,
+    "media_count": 0,
+    "tier": "tier3",
+    "matched_keywords": {
+      "tier1": {},
+      "tier2": {}
+    },
+    "captured_at": "2026-12-05T23:19:55.684701+00:00"
+  },
+  "117735731412880054": {
+    "id": "117735731412880054",
+    "created_at": "2026-12-05T21:04:50.748Z",
+    "url": "https://truthsocial.com/@realDonaldTrump/117735731412880054",
+    "text": "",
+    "activity_type": "post",
+    "source": "cnn_historical_archive",
+    "original_account": null,
+    "media_count": 0,
+    "tier": "tier3",
+    "matched_keywords": {
+      "tier1": {},
+      "tier2": {}
+    },
+    "captured_at": "2026-12-05T23:19:55.684709+00:00"
+  },
+  "117735691468187190": {
+    "id": "117735691468187190",
+    "created_at": "2026-12-05T20:54:41.239Z",
+    "url": "https://truthsocial.com/@realDonaldTrump/117735691468187190",
+    "text": "",
+    "activity_type": "post",
+    "source": "cnn_historical_archive",
+    "original_account": null,
+    "media_count": 0,
+    "tier": "tier3",
+    "matched_keywords": {
+      "tier1": {},
+      "tier2": {}
+    },
+    "captured_at": "2026-12-05T23:19:55.684718+00:00"
+  },
+  "117735686269185590": {
+    "id": "117735686269185590",
+    "created_at": "2026-12-05T20:53:21.909Z",
+    "url": "https://truthsocial.com/@realDonaldTrump/117735686269185590",
+    "text": "Just a short while ago, Nidal Malik Hasan, the vicious murderer in the tragic and infamous 2009 Fort Hood massacre, was executed by firing squad at Fort Hood, Texas. This was an Act of Justice for the 13 beautiful souls who Hasan murdered, including a pregnant woman and her baby, and the 30 others so terribly injured, on that horrible day. So much grief and pain, so many families ripped apart by this terrorist's monstrous actions. Under my leadership, the United States will never be a safe haven for terrorists who brutally murder and attack innocent Americans. God Bless the victims, and their loved ones, and God Bless the United States of America. President DONALD J. TRUMP",
+    "activity_type": "post",
+    "source": "cnn_historical_archive",
+    "original_account": null,
+    "media_count": 0,
+    "tier": "tier1",
+    "matched_keywords": {
+      "tier1": {
+        "war_escalation": [
+          "attack"
+        ]
+      },
+      "tier2": {
+        "tech_broad": [
+          "AI"
+        ]
+      }
+    },
+    "captured_at": "2026-12-05T23:19:55.685202+00:00"
   }
 }
