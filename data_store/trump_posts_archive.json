@@ -91958,5 +91958,120 @@
       }
     },
     "captured_at": "2026-12-04T17:59:47.408302+00:00"
+  },
+  "117729725990745132": {
+    "id": "117729725990745132",
+    "created_at": "2026-12-04T19:37:35.278Z",
+    "url": "https://truthsocial.com/@realDonaldTrump/117729725990745132",
+    "text": "265 Billion Dollars worth of Construction! President DONALD J. TRUMP",
+    "activity_type": "post",
+    "source": "cnn_historical_archive",
+    "original_account": null,
+    "media_count": 0,
+    "tier": "tier1",
+    "matched_keywords": {
+      "tier1": {
+        "currency": [
+          "dollar"
+        ]
+      },
+      "tier2": {}
+    },
+    "captured_at": "2026-12-05T00:43:10.703982+00:00"
+  },
+  "117729724166609233": {
+    "id": "117729724166609233",
+    "created_at": "2026-12-04T19:37:07.443Z",
+    "url": "https://truthsocial.com/@realDonaldTrump/117729724166609233",
+    "text": "",
+    "activity_type": "post",
+    "source": "cnn_historical_archive",
+    "original_account": null,
+    "media_count": 0,
+    "tier": "tier3",
+    "matched_keywords": {
+      "tier1": {},
+      "tier2": {}
+    },
+    "captured_at": "2026-12-05T00:43:10.704016+00:00"
+  },
+  "117729504743355303": {
+    "id": "117729504743355303",
+    "created_at": "2026-12-04T18:41:19.310Z",
+    "url": "https://truthsocial.com/@realDonaldTrump/117729504743355303",
+    "text": "John Bolton, a total sleazebag, has been sentenced to 6 months in prison for his numerous improprieties, and is remanded to pay a 2.25 Million Dollar fine, plus the forfeiture of all Retirement Benefits. He did not serve our Country well and, when you don't, this is what should happen! President DONALD J. TRUMP",
+    "activity_type": "post",
+    "source": "cnn_historical_archive",
+    "original_account": null,
+    "media_count": 0,
+    "tier": "tier1",
+    "matched_keywords": {
+      "tier1": {
+        "currency": [
+          "dollar"
+        ]
+      },
+      "tier2": {}
+    },
+    "captured_at": "2026-12-05T00:43:10.704119+00:00"
+  },
+  "117729453709730733": {
+    "id": "117729453709730733",
+    "created_at": "2026-12-04T18:28:20.600Z",
+    "url": "https://truthsocial.com/@realDonaldTrump/117729453709730733",
+    "text": "A BIG WIN on The Kennedy Center regarding the much needed closure of the structure — which will allow a Complete and Total Renovation of the Building. Judge Cooper did the right thing, and construction will begin as soon as the Trump Administration, and everyone who worked so hard on this Development, are given recognition for the incredible work they have done in planning, financing, fundraising, future fundraising, and the actual, soon to begin, construction of the Building. This will be, at its completion, among the Finest Performing Arts Facilities, anywhere in the World. It is a very exciting Project, and the Trump Administration looks forward to bringing it to fruition! President DONALD J. TRUMP",
+    "activity_type": "post",
+    "source": "cnn_historical_archive",
+    "original_account": null,
+    "media_count": 0,
+    "tier": "tier1",
+    "matched_keywords": {
+      "tier1": {
+        "war_escalation": [
+          "war"
+        ]
+      },
+      "tier2": {
+        "tech_broad": [
+          "AI"
+        ]
+      }
+    },
+    "captured_at": "2026-12-05T00:43:10.704245+00:00"
+  },
+  "117729446464084522": {
+    "id": "117729446464084522",
+    "created_at": "2026-12-04T18:26:30.040Z",
+    "url": "https://truthsocial.com/@realDonaldTrump/117729446464084522",
+    "text": "Will soon be landing in Arizona where I will be attending the T.S.M.C. Groundbreaking. This is a Historic Event. The Company is the largest maker of Chips in the World, having close to 100% of the Market, and they are now coming with a 265 Billion Dollar Investment into the United States of America — Thank you President Trump! American Chipmaking ability has been reduced from almost 100%, many years ago, to almost ZERO, now, but will shortly be a very substantial part of the Market. It is an Honor to be with Chairman and CEO of Taiwan Semiconductor Manufacturing Company, the Great Dr. C.C. Wei, and all of his Executives that so brilliantly help make the Company run. At the conclusion of this meeting, I will be heading to the beautiful Reagan Library where, if people remember, we had one of our original Republican Primary Debates. It obviously worked out very well — I look forward to being there again! President DONALD J. TRUMP",
+    "activity_type": "post",
+    "source": "cnn_historical_archive",
+    "original_account": null,
+    "media_count": 0,
+    "tier": "tier1",
+    "matched_keywords": {
+      "tier1": {
+        "tariff": [
+          "100%"
+        ],
+        "company_named": [
+          "Taiwan Semi"
+        ],
+        "war_escalation": [
+          "war"
+        ],
+        "currency": [
+          "dollar"
+        ]
+      },
+      "tier2": {
+        "tech_broad": [
+          "chips",
+          "AI",
+          "semiconductor"
+        ]
+      }
+    },
+    "captured_at": "2026-12-05T00:43:10.704364+00:00"
   }
 }
