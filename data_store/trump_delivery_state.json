@@ -59541,12 +59541,12 @@
       "post_id": "117735737982099054",
       "created_at": "2026-12-05T21:06:30.986Z",
       "source": "cnn_historical_archive",
-      "delivery_state": "pending",
-      "claimed_at": null,
+      "delivery_state": "claimed",
+      "claimed_at": "2026-12-05T23:20:34.599353+00:00",
       "resolved_at": null,
       "run_id": "47581750816",
       "workflow_attempt_id": "47581750816:1",
-      "stage_code": "captured_pending"
+      "stage_code": "claimed_before_send"
     },
     "117735733257624851": {
       "post_id": "117735733257624851",
