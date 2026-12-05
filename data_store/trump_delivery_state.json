@@ -59376,12 +59376,12 @@
       "post_id": "117729504743355303",
       "created_at": "2026-12-04T18:41:19.310Z",
       "source": "cnn_historical_archive",
-      "delivery_state": "claimed",
+      "delivery_state": "sent",
       "claimed_at": "2026-12-05T00:43:29.871738+00:00",
-      "resolved_at": null,
+      "resolved_at": "2026-12-05T00:43:32.595527+00:00",
       "run_id": "47456275127",
       "workflow_attempt_id": "47456275127:1",
-      "stage_code": "claimed_before_send"
+      "stage_code": "resolved_sent"
     },
     "117729453709730733": {
       "post_id": "117729453709730733",
