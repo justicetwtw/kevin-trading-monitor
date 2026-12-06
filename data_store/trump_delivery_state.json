@@ -59695,12 +59695,12 @@
       "post_id": "117740521380307545",
       "created_at": "2026-12-06T17:22:59.850Z",
       "source": "cnn_historical_archive",
-      "delivery_state": "claimed",
+      "delivery_state": "sent",
       "claimed_at": "2026-12-06T21:16:47.208892+00:00",
-      "resolved_at": null,
+      "resolved_at": "2026-12-06T21:16:50.447130+00:00",
       "run_id": "47702606448",
       "workflow_attempt_id": "47702606448:1",
-      "stage_code": "claimed_before_send"
+      "stage_code": "resolved_sent"
     },
     "117740520777649761": {
       "post_id": "117740520777649761",
