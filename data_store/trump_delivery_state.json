@@ -59629,12 +59629,12 @@
       "post_id": "117739312180960606",
       "created_at": "2026-12-06T12:15:28.933Z",
       "source": "cnn_historical_archive",
-      "delivery_state": "pending",
-      "claimed_at": null,
+      "delivery_state": "claimed",
+      "claimed_at": "2026-12-06T13:09:33.297829+00:00",
       "resolved_at": null,
       "run_id": "47653206564",
       "workflow_attempt_id": "47653206564:1",
-      "stage_code": "captured_pending"
+      "stage_code": "claimed_before_send"
     }
   }
 }
