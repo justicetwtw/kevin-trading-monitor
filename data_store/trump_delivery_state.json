@@ -60036,12 +60036,12 @@
       "post_id": "117743140535422555",
       "created_at": "2026-12-07T04:29:04.986Z",
       "source": "cnn_historical_archive",
-      "delivery_state": "claimed",
+      "delivery_state": "sent",
       "claimed_at": "2026-12-07T12:01:09.598021+00:00",
-      "resolved_at": null,
+      "resolved_at": "2026-12-07T12:01:13.621367+00:00",
       "run_id": "47815472669",
       "workflow_attempt_id": "47815472669:1",
-      "stage_code": "claimed_before_send"
+      "stage_code": "resolved_sent"
     },
     "117743139975417941": {
       "post_id": "117743139975417941",
