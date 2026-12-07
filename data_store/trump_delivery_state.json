@@ -59860,12 +59860,12 @@
       "post_id": "117742518256650983",
       "created_at": "2026-12-07T01:50:49.764Z",
       "source": "cnn_historical_archive",
-      "delivery_state": "claimed",
+      "delivery_state": "sent",
       "claimed_at": "2026-12-07T02:35:24.986664+00:00",
-      "resolved_at": null,
+      "resolved_at": "2026-12-07T02:35:28.198947+00:00",
       "run_id": "47736372164",
       "workflow_attempt_id": "47736372164:1",
-      "stage_code": "claimed_before_send"
+      "stage_code": "resolved_sent"
     },
     "117742511828851594": {
       "post_id": "117742511828851594",
