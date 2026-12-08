@@ -60146,12 +60146,12 @@
       "post_id": "117750483210364061",
       "created_at": "2026-12-08T11:36:25.313Z",
       "source": "cnn_historical_archive",
-      "delivery_state": "pending",
-      "claimed_at": null,
+      "delivery_state": "claimed",
+      "claimed_at": "2026-12-08T12:19:16.703580+00:00",
       "resolved_at": null,
       "run_id": "48058090388",
       "workflow_attempt_id": "48058090388:1",
-      "stage_code": "captured_pending"
+      "stage_code": "claimed_before_send"
     },
     "117750480295214224": {
       "post_id": "117750480295214224",
