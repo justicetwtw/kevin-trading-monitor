@@ -93390,5 +93390,123 @@
       }
     },
     "captured_at": "2026-12-08T12:18:27.477010+00:00"
+  },
+  "117752493091325753": {
+    "id": "117752493091325753",
+    "created_at": "2026-12-08T20:07:33.663Z",
+    "url": "https://truthsocial.com/@realDonaldTrump/117752493091325753",
+    "text": "I am pleased to inform the loved ones of those killed by Nidal Hasan that, for numerous reasons, and at the request of many, I am hereby declaring his violent and vicious attack to be an Act of Terrorism, and that the number of people killed will be, from this point forth, 14, which includes the baby of Francheska Velez. Thank you for your attention to this matter. President DONALD J. TRUMP",
+    "activity_type": "post",
+    "source": "cnn_historical_archive",
+    "original_account": null,
+    "media_count": 0,
+    "tier": "tier1",
+    "matched_keywords": {
+      "tier1": {
+        "war_escalation": [
+          "attack"
+        ]
+      },
+      "tier2": {}
+    },
+    "captured_at": "2026-12-08T23:37:22.686757+00:00"
+  },
+  "117752168457844108": {
+    "id": "117752168457844108",
+    "created_at": "2026-12-08T18:45:00.149Z",
+    "url": "https://truthsocial.com/@realDonaldTrump/117752168457844108",
+    "text": "",
+    "activity_type": "post",
+    "source": "cnn_historical_archive",
+    "original_account": null,
+    "media_count": 0,
+    "tier": "tier3",
+    "matched_keywords": {
+      "tier1": {},
+      "tier2": {}
+    },
+    "captured_at": "2026-12-08T23:37:22.686797+00:00"
+  },
+  "117752168005112506": {
+    "id": "117752168005112506",
+    "created_at": "2026-12-08T18:44:53.242Z",
+    "url": "https://truthsocial.com/@realDonaldTrump/117752168005112506",
+    "text": "",
+    "activity_type": "post",
+    "source": "cnn_historical_archive",
+    "original_account": null,
+    "media_count": 0,
+    "tier": "tier3",
+    "matched_keywords": {
+      "tier1": {},
+      "tier2": {}
+    },
+    "captured_at": "2026-12-08T23:37:22.686817+00:00"
+  },
+  "117750595489259961": {
+    "id": "117750595489259961",
+    "created_at": "2026-12-08T12:04:58.553Z",
+    "url": "https://truthsocial.com/@realDonaldTrump/117750595489259961",
+    "text": "The Ballroom that is being built at the White House is a contribution to the United States of America, not to President Donald J. Trump! It will be permanently owned by our Country, not by me. The people that contributed to this incredible Project are not giving money to me, or to anyone else for that matter, they are giving money for the construction of a Magnificent Building, that has been desperately needed at the White House, and that former Presidents have badly wanted for over 150 years. Over the last few months, President Xi, of China, and King Charles, of the United Kingdom, would have much preferred to be hosted in a large, State of the Art Room that could have handled many Guests, instead of the existing space in the White House, which can properly handle not many more than 100. Frankly, it was ridiculous. Each Country was hoping to have 300 to 500 people at their visit, before even counting the Guests of the United States of America. I said to them, \"How about 10?\" I will only have the use of this vitally needed Ballroom, which is being built on time, and under budget, for the last 6 months of my Administration. It is a Gift to America, and the Patriots that contributed, thereby making it possible, should be praised for their generosity! Thank you for your attention to this matter. President DONALD J. TRUMP",
+    "activity_type": "post",
+    "source": "cnn_historical_archive",
+    "original_account": null,
+    "media_count": 0,
+    "tier": "tier2",
+    "matched_keywords": {
+      "tier1": {},
+      "tier2": {
+        "trade_general": [
+          "China"
+        ],
+        "tech_broad": [
+          "AI"
+        ]
+      }
+    },
+    "captured_at": "2026-12-08T23:37:22.687035+00:00"
+  },
+  "117750593870113515": {
+    "id": "117750593870113515",
+    "created_at": "2026-12-08T12:04:33.847Z",
+    "url": "https://truthsocial.com/@realDonaldTrump/117750593870113515",
+    "text": "Bombshell declassified memo puts Obama inside Crossfire Hurricane probe during 2016 election: https://justthenews.com/accountability/political-ethics/newly-declassified-memo-suggests-obama-involved-russia-probe-during",
+    "activity_type": "post",
+    "source": "cnn_historical_archive",
+    "original_account": null,
+    "media_count": 0,
+    "tier": "tier1",
+    "matched_keywords": {
+      "tier1": {
+        "war_escalation": [
+          "bomb"
+        ],
+        "fed_intervention": [
+          "fire"
+        ]
+      },
+      "tier2": {}
+    },
+    "captured_at": "2026-12-08T23:37:22.687147+00:00"
+  },
+  "117750591710400921": {
+    "id": "117750591710400921",
+    "created_at": "2026-12-08T12:04:00.893Z",
+    "url": "https://truthsocial.com/@realDonaldTrump/117750591710400921",
+    "text": "Memo Suggests Obama Joined Crossfire Hurricane Meetings: https://wisevoter.com/world/us/2026/12/06/declassified-memo-obama-crossfire-hurricane-meetings",
+    "activity_type": "post",
+    "source": "cnn_historical_archive",
+    "original_account": null,
+    "media_count": 0,
+    "tier": "tier1",
+    "matched_keywords": {
+      "tier1": {
+        "fed_intervention": [
+          "fire"
+        ]
+      },
+      "tier2": {}
+    },
+    "captured_at": "2026-12-08T23:37:22.687252+00:00"
   }
 }
