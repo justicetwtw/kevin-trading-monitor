@@ -60223,12 +60223,12 @@
       "post_id": "117750307054553210",
       "created_at": "2026-12-08T10:51:37.389Z",
       "source": "cnn_historical_archive",
-      "delivery_state": "pending",
-      "claimed_at": null,
+      "delivery_state": "claimed",
+      "claimed_at": "2026-12-08T12:18:36.898506+00:00",
       "resolved_at": null,
       "run_id": "48058090388",
       "workflow_attempt_id": "48058090388:1",
-      "stage_code": "captured_pending"
+      "stage_code": "claimed_before_send"
     }
   }
 }
