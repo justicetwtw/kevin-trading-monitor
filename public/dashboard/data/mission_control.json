@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T02:56:21.791094+08:00",
+  "generated_at": "2026-12-09T15:47:39.089932+08:00",
   "source_files": [
     "position_snapshot.json",
     "drawdown_history.json",
@@ -22,7 +22,7 @@
       "position_workflow_status": null,
       "trump_monitor_status": "healthy",
       "trump_monitor_source": "cnn_historical_archive",
-      "trump_monitor_checked_at": "2026-12-08T12:19:27.835119+00:00",
+      "trump_monitor_checked_at": "2026-12-08T23:38:09.971172+00:00",
       "estimated_account_value": null,
       "snapshot_at": null,
       "snapshot_age_hours": null,
@@ -65,7 +65,7 @@
         "category": "source_health",
         "symbol": null,
         "title": "Trump monitor health is stale",
-        "detail": "Last verified check is approximately 6.6 hours old."
+        "detail": "Last verified check is approximately 8.2 hours old."
       },
       {
         "severity": "P1",
@@ -109,9 +109,9 @@
     "trump_monitor": {
       "status": "healthy",
       "source": "cnn_historical_archive",
-      "latest_post_at": "2026-12-08T11:40:49.281000+00:00",
-      "checked_at": "2026-12-08T12:19:27.835119+00:00",
-      "health_age_hours": 6.6,
+      "latest_post_at": "2026-12-08T20:07:33.663000+00:00",
+      "checked_at": "2026-12-08T23:38:09.971172+00:00",
+      "health_age_hours": 8.2,
       "attempts": [
         {
           "status": "unavailable",
@@ -124,22 +124,22 @@
         },
         {
           "source": "cnn_historical_archive",
-          "raw_count": 38353,
+          "raw_count": 38359,
           "returned_count": 1000,
           "source_limit": 1000,
           "status": "healthy",
-          "latest_post_at": "2026-12-08T11:40:49.281000+00:00",
+          "latest_post_at": "2026-12-08T20:07:33.663000+00:00",
           "error": null
         }
       ],
-      "source_raw_count": 38353,
+      "source_raw_count": 38359,
       "source_returned_count": 1000,
       "source_limit": 1000,
       "capture_started_at": "2026-07-21T03:36:31.193788+00:00",
       "initial_backfill_hours": 24,
       "eligible_count": 1000,
-      "new_count": 9,
-      "delivered_count": 8,
+      "new_count": 6,
+      "delivered_count": 4,
       "delivery_status": "delivery_ambiguous",
       "capture_policy": "all_posts_replies_retruths_after_capture_checkpoint",
       "keyword_policy": "tier_is_metadata_and_notification_urgency_only",
@@ -326,8 +326,8 @@
         "total_score": null,
         "coverage": 0.6,
         "action_band": null,
-        "ivr": 0.1,
-        "ivp": 0.7,
+        "ivr": 0.3,
+        "ivp": 1.4,
         "options_status": "ok",
         "not_a_trade_signal": true
       },
@@ -388,7 +388,7 @@
     ],
     "focus_engine": {
       "schema_version": 1,
-      "generated_at": "2026-12-08T18:56:21.791075+00:00",
+      "generated_at": "2026-12-09T07:47:39.089913+00:00",
       "enabled": false,
       "mode": "shadow",
       "reason": "FOCUS_ENGINE_ENABLED != 1; shadow engine not displayed",
