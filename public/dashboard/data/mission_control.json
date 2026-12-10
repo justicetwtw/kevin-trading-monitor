@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T19:24:17.856673+08:00",
+  "generated_at": "2026-12-11T07:19:40.604004+08:00",
   "source_files": [
     "position_snapshot.json",
     "drawdown_history.json",
@@ -29,7 +29,7 @@
       "tracked_theme_count": 3,
       "tracked_thesis_count": 3,
       "allocation_candidate_count": 4,
-      "needs_attention_count": 7
+      "needs_attention_count": 8
     },
     "attention": [
       {
@@ -59,6 +59,13 @@
         "symbol": "SNDK",
         "title": "Scheduled thesis review is due",
         "detail": "Review date: 2026-07-31"
+      },
+      {
+        "severity": "P1",
+        "category": "source_health",
+        "symbol": null,
+        "title": "Trump monitor health is stale",
+        "detail": "Last verified check is approximately 12.5 hours old."
       },
       {
         "severity": "P1",
@@ -104,7 +111,7 @@
       "source": "cnn_historical_archive",
       "latest_post_at": "2026-12-09T23:58:10.759000+00:00",
       "checked_at": "2026-12-10T10:52:25.969202+00:00",
-      "health_age_hours": 0.5,
+      "health_age_hours": 12.5,
       "attempts": [
         {
           "status": "unavailable",
@@ -381,7 +388,7 @@
     ],
     "focus_engine": {
       "schema_version": 1,
-      "generated_at": "2026-12-10T11:24:17.856651+00:00",
+      "generated_at": "2026-12-10T23:19:40.603985+00:00",
       "enabled": false,
       "mode": "shadow",
       "reason": "FOCUS_ENGINE_ENABLED != 1; shadow engine not displayed",
