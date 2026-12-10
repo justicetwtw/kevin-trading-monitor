@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T05:31:25.542163+08:00",
+  "generated_at": "2026-12-10T19:24:17.517785+08:00",
   "source_files": [
     "alerts_log.csv",
     "earnings_calendar.json"
@@ -8,14 +8,6 @@
   "data": {
     "alerts": [],
     "earnings_calendar": [
-      {
-        "symbol": "SNPS",
-        "earnings_date": "2026-12-08"
-      },
-      {
-        "symbol": "AVAV",
-        "earnings_date": "2026-12-08"
-      },
       {
         "symbol": "AVGO",
         "earnings_date": "2026-12-09"
@@ -237,6 +229,10 @@
         "earnings_date": "2027-02-24"
       },
       {
+        "symbol": "SNPS",
+        "earnings_date": "2027-02-24"
+      },
+      {
         "symbol": "CEG",
         "earnings_date": "2027-02-24"
       },
@@ -286,6 +282,10 @@
       },
       {
         "symbol": "CRWD",
+        "earnings_date": "2027-03-02"
+      },
+      {
+        "symbol": "AVAV",
         "earnings_date": "2027-03-02"
       },
       {
