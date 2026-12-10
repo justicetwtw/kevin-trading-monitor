@@ -35,6 +35,7 @@
   },
   "2026-12-10": {
     "tw_close": true,
-    "us_premarket": true
+    "us_premarket": true,
+    "us_midday": true
   }
 }
