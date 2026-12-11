@@ -93694,5 +93694,182 @@
       "tier2": {}
     },
     "captured_at": "2026-12-10T10:52:11.139230+00:00"
+  },
+  "117763600257404139": {
+    "id": "117763600257404139",
+    "created_at": "2026-12-10T19:12:15.568Z",
+    "url": "https://truthsocial.com/@realDonaldTrump/117763600257404139",
+    "text": "The Federal Reserve Board just drove down the Stock Market 1500 points, or 2.3 Trillion Dollars. Their Interest Rate Policy is INSANE! If they would lower Rates, they would save 660 Billion Dollars for each point, open the Housing Market, and allow our Country to start making serious money — and immediately use that money to pay down debt. It's almost as though they want to see our Country do badly, but that couldn't be possible, could it? It's all so simple. We should pay the lowest Interest Rate of any country in the World because, without us, those countries would not be elite, they would be bankrupt! President DONALD J. TRUMP",
+    "activity_type": "post",
+    "source": "cnn_historical_archive",
+    "original_account": null,
+    "media_count": 0,
+    "tier": "tier1",
+    "matched_keywords": {
+      "tier1": {
+        "fed_intervention": [
+          "Fed",
+          "Federal Reserve",
+          "lower rates"
+        ],
+        "currency": [
+          "dollar"
+        ]
+      },
+      "tier2": {
+        "market_general": [
+          "stock market"
+        ]
+      }
+    },
+    "captured_at": "2026-12-11T03:56:56.821508+00:00"
+  },
+  "117761713045815695": {
+    "id": "117761713045815695",
+    "created_at": "2026-12-10T11:12:19.004Z",
+    "url": "https://truthsocial.com/@realDonaldTrump/117761713045815695",
+    "text": "RT @realDonaldTrumpWe're in the process of winning the war with Iran and the Democrats are demanding that we bring home the troops, and quit. But we can't do that because Iran can never have a Nuclear Weapon, and they won't! President DJT",
+    "activity_type": "post",
+    "source": "cnn_historical_archive",
+    "original_account": null,
+    "media_count": 0,
+    "tier": "tier1",
+    "matched_keywords": {
+      "tier1": {
+        "war_escalation": [
+          "war"
+        ]
+      },
+      "tier2": {}
+    },
+    "captured_at": "2026-12-11T03:56:56.821653+00:00"
+  },
+  "117761712131254919": {
+    "id": "117761712131254919",
+    "created_at": "2026-12-10T11:12:05.049Z",
+    "url": "https://truthsocial.com/@realDonaldTrump/117761712131254919",
+    "text": "RT: https://truthsocial.com/users/realDonaldTrump/statuses/117761711368547254",
+    "activity_type": "post",
+    "source": "cnn_historical_archive",
+    "original_account": null,
+    "media_count": 0,
+    "tier": "tier3",
+    "matched_keywords": {
+      "tier1": {},
+      "tier2": {}
+    },
+    "captured_at": "2026-12-11T03:56:56.821756+00:00"
+  },
+  "117761711368547254": {
+    "id": "117761711368547254",
+    "created_at": "2026-12-10T11:11:53.411Z",
+    "url": "https://truthsocial.com/@realDonaldTrump/117761711368547254",
+    "text": "",
+    "activity_type": "post",
+    "source": "cnn_historical_archive",
+    "original_account": null,
+    "media_count": 0,
+    "tier": "tier3",
+    "matched_keywords": {
+      "tier1": {},
+      "tier2": {}
+    },
+    "captured_at": "2026-12-11T03:56:56.821776+00:00"
+  },
+  "117761710021165508": {
+    "id": "117761710021165508",
+    "created_at": "2026-12-10T11:11:32.852Z",
+    "url": "https://truthsocial.com/@realDonaldTrump/117761710021165508",
+    "text": "RT: https://truthsocial.com/users/realDonaldTrump/statuses/117761707692622154",
+    "activity_type": "post",
+    "source": "cnn_historical_archive",
+    "original_account": null,
+    "media_count": 0,
+    "tier": "tier3",
+    "matched_keywords": {
+      "tier1": {},
+      "tier2": {}
+    },
+    "captured_at": "2026-12-11T03:56:56.821869+00:00"
+  },
+  "117761707692622154": {
+    "id": "117761707692622154",
+    "created_at": "2026-12-10T11:10:57.321Z",
+    "url": "https://truthsocial.com/@realDonaldTrump/117761707692622154",
+    "text": "",
+    "activity_type": "post",
+    "source": "cnn_historical_archive",
+    "original_account": null,
+    "media_count": 0,
+    "tier": "tier3",
+    "matched_keywords": {
+      "tier1": {},
+      "tier2": {}
+    },
+    "captured_at": "2026-12-11T03:56:56.821887+00:00"
+  },
+  "117761706115143677": {
+    "id": "117761706115143677",
+    "created_at": "2026-12-10T11:10:33.251Z",
+    "url": "https://truthsocial.com/@realDonaldTrump/117761706115143677",
+    "text": "RT: https://truthsocial.com/users/realDonaldTrump/statuses/117761705439002296",
+    "activity_type": "post",
+    "source": "cnn_historical_archive",
+    "original_account": null,
+    "media_count": 0,
+    "tier": "tier3",
+    "matched_keywords": {
+      "tier1": {},
+      "tier2": {}
+    },
+    "captured_at": "2026-12-11T03:56:56.821975+00:00"
+  },
+  "117761705439002296": {
+    "id": "117761705439002296",
+    "created_at": "2026-12-10T11:10:22.932Z",
+    "url": "https://truthsocial.com/@realDonaldTrump/117761705439002296",
+    "text": "",
+    "activity_type": "post",
+    "source": "cnn_historical_archive",
+    "original_account": null,
+    "media_count": 0,
+    "tier": "tier3",
+    "matched_keywords": {
+      "tier1": {},
+      "tier2": {}
+    },
+    "captured_at": "2026-12-11T03:56:56.821996+00:00"
+  },
+  "117761703652152068": {
+    "id": "117761703652152068",
+    "created_at": "2026-12-10T11:09:55.667Z",
+    "url": "https://truthsocial.com/@realDonaldTrump/117761703652152068",
+    "text": "RT: https://truthsocial.com/users/realDonaldTrump/statuses/117761703060337795",
+    "activity_type": "post",
+    "source": "cnn_historical_archive",
+    "original_account": null,
+    "media_count": 0,
+    "tier": "tier3",
+    "matched_keywords": {
+      "tier1": {},
+      "tier2": {}
+    },
+    "captured_at": "2026-12-11T03:56:56.822105+00:00"
+  },
+  "117761703060337795": {
+    "id": "117761703060337795",
+    "created_at": "2026-12-10T11:09:46.638Z",
+    "url": "https://truthsocial.com/@realDonaldTrump/117761703060337795",
+    "text": "",
+    "activity_type": "post",
+    "source": "cnn_historical_archive",
+    "original_account": null,
+    "media_count": 0,
+    "tier": "tier3",
+    "matched_keywords": {
+      "tier1": {},
+      "tier2": {}
+    },
+    "captured_at": "2026-12-11T03:56:56.822121+00:00"
   }
 }
