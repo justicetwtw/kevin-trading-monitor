@@ -60454,12 +60454,12 @@
       "post_id": "117761706115143677",
       "created_at": "2026-12-10T11:10:33.251Z",
       "source": "cnn_historical_archive",
-      "delivery_state": "claimed",
+      "delivery_state": "sent",
       "claimed_at": "2026-12-11T03:57:24.363796+00:00",
-      "resolved_at": null,
+      "resolved_at": "2026-12-11T03:57:27.394105+00:00",
       "run_id": "48709437475",
       "workflow_attempt_id": "48709437475:1",
-      "stage_code": "claimed_before_send"
+      "stage_code": "resolved_sent"
     },
     "117761705439002296": {
       "post_id": "117761705439002296",
