@@ -1424,6 +1424,16 @@
           "workflow_run_id": "48734364426",
           "schedule_source": "32 14 * * 1-5",
           "workflow_started_at": "2026-12-11T07:12:06Z"
+        },
+        {
+          "at": "2026-12-11T15:16:39.338685+08:00",
+          "outcome": "early",
+          "stage_code": null,
+          "status": null,
+          "lateness_minutes": null,
+          "workflow_run_id": "48734874801",
+          "schedule_source": "39 14 * * 1-5",
+          "workflow_started_at": "2026-12-11T07:15:51Z"
         }
       ]
     }
