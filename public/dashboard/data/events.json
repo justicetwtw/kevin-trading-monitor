@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T07:49:57.852418+08:00",
+  "generated_at": "2026-12-12T20:23:42.146019+08:00",
   "source_files": [
     "alerts_log.csv",
     "earnings_calendar.json"
@@ -8,14 +8,6 @@
   "data": {
     "alerts": [],
     "earnings_calendar": [
-      {
-        "symbol": "COST",
-        "earnings_date": "2026-12-10"
-      },
-      {
-        "symbol": "UEC",
-        "earnings_date": "2026-12-10"
-      },
       {
         "symbol": "ORCL",
         "earnings_date": "2026-12-14"
@@ -289,8 +281,16 @@
         "earnings_date": "2027-03-03"
       },
       {
+        "symbol": "COST",
+        "earnings_date": "2027-03-04"
+      },
+      {
         "symbol": "MRVL",
         "earnings_date": "2027-03-04"
+      },
+      {
+        "symbol": "UEC",
+        "earnings_date": "2027-03-09"
       },
       {
         "symbol": "ADBE",

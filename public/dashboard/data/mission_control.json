@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T07:49:58.103893+08:00",
+  "generated_at": "2026-12-12T20:23:42.387239+08:00",
   "source_files": [
     "position_snapshot.json",
     "drawdown_history.json",
@@ -22,7 +22,7 @@
       "position_workflow_status": null,
       "trump_monitor_status": "healthy",
       "trump_monitor_source": "cnn_historical_archive",
-      "trump_monitor_checked_at": "2026-12-11T20:20:57.299436+00:00",
+      "trump_monitor_checked_at": "2026-12-12T10:36:28.978251+00:00",
       "estimated_account_value": null,
       "snapshot_at": null,
       "snapshot_age_hours": null,
@@ -65,7 +65,7 @@
         "category": "source_health",
         "symbol": null,
         "title": "Trump monitor health is stale",
-        "detail": "Last verified check is approximately 3.5 hours old."
+        "detail": "Last verified check is approximately 1.8 hours old."
       },
       {
         "severity": "P1",
@@ -110,8 +110,8 @@
       "status": "healthy",
       "source": "cnn_historical_archive",
       "latest_post_at": "2026-12-10T19:12:15.568000+00:00",
-      "checked_at": "2026-12-11T20:20:57.299436+00:00",
-      "health_age_hours": 3.5,
+      "checked_at": "2026-12-12T10:36:28.978251+00:00",
+      "health_age_hours": 1.8,
       "attempts": [
         {
           "status": "unavailable",
@@ -326,8 +326,8 @@
         "total_score": null,
         "coverage": 0.6,
         "action_band": null,
-        "ivr": 0.0,
-        "ivp": 0.0,
+        "ivr": 73.6,
+        "ivp": 49.7,
         "options_status": "ok",
         "not_a_trade_signal": true
       },
@@ -344,8 +344,8 @@
         "total_score": null,
         "coverage": 0.6,
         "action_band": null,
-        "ivr": 0.2,
-        "ivp": 0.7,
+        "ivr": 77.4,
+        "ivp": 93.3,
         "options_status": "ok",
         "not_a_trade_signal": true
       },
@@ -388,7 +388,7 @@
     ],
     "focus_engine": {
       "schema_version": 1,
-      "generated_at": "2026-12-11T23:49:58.103875+00:00",
+      "generated_at": "2026-12-12T12:23:42.387221+00:00",
       "enabled": false,
       "mode": "shadow",
       "reason": "FOCUS_ENGINE_ENABLED != 1; shadow engine not displayed",
