@@ -1,7 +1,7 @@
 {
-  "status": "healthy",
-  "source": "cnn_historical_archive",
-  "latest_post_at": "2026-12-10T19:12:15.568000+00:00",
+  "status": "unavailable",
+  "source": null,
+  "latest_post_at": null,
   "attempts": [
     {
       "status": "unavailable",
@@ -17,30 +17,30 @@
       "raw_count": 38377,
       "returned_count": 1000,
       "source_limit": 1000,
-      "status": "healthy",
+      "status": "stale",
       "latest_post_at": "2026-12-10T19:12:15.568000+00:00",
-      "error": null
+      "error": "latest_post_too_old_for_live_monitor"
     }
   ],
-  "source_raw_count": 38377,
-  "source_returned_count": 1000,
+  "source_raw_count": 0,
+  "source_returned_count": 0,
   "source_limit": 1000,
-  "source_window_bounded": true,
+  "source_window_bounded": false,
   "capture_started_at": "2026-07-21T03:36:31.193788+00:00",
   "initial_backfill_hours": 24,
-  "eligible_count": 1000,
+  "eligible_count": 0,
   "timestamp_missing_count": 0,
   "new_count": 0,
   "archived_count": 0,
   "delivered_count": 0,
-  "delivery_status": "unresolved_delivery_backlog",
+  "delivery_status": "source_unavailable",
   "delivery_requires_all_recipients": true,
-  "checked_at": "2026-12-12T10:36:28.978251+00:00",
+  "checked_at": "2026-12-13T02:14:49.893403+00:00",
   "capture_policy": "all_posts_replies_retruths_after_capture_checkpoint",
   "keyword_policy": "tier_is_metadata_and_notification_urgency_only",
   "source_completeness_verified": false,
-  "source_completeness_note": "Fresh mirror available; 100% parity with official Truth Social and recovery beyond the bounded source window are unverified.",
-  "last_unavailable_notice_at": null,
+  "source_completeness_note": "No current source; completeness cannot be verified.",
+  "last_unavailable_notice_at": "2026-12-13T02:14:49.893383+00:00",
   "translation_status": "unavailable",
   "translation_provider": null,
   "translation_attempted_count": 0,
@@ -48,15 +48,5 @@
   "translation_noop_count": 0,
   "translation_failed_count": 0,
   "translation_budget_exhausted_count": 0,
-  "translation_fidelity_mismatch_count": 0,
-  "delivery_unresolved_backlog_count": 16,
-  "delivery_failed_backlog_count": 0,
-  "delivery_archive_missing_failed_count": 0,
-  "delivery_ledger_counts": {
-    "claimed": 13,
-    "pending": 0,
-    "failed": 0,
-    "ambiguous": 3,
-    "sent": 5676
-  }
+  "translation_fidelity_mismatch_count": 0
 }
