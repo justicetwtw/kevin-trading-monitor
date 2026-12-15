@@ -1,11 +1,6 @@
 {
   "00631L.TW::twstock": {
-    "last_sent": "2026-11-23T18:39:56.288626+00:00",
-    "alert_level": "green",
-    "tags": []
-  },
-  "2330.TW::twstock": {
-    "last_sent": "2026-11-20T15:42:29.250603+00:00",
+    "last_sent": "2026-12-15T02:29:54.627023+00:00",
     "alert_level": "green",
     "tags": []
   }
