@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T10:31:41.108223+08:00",
+  "generated_at": "2026-12-16T18:15:17.780961+08:00",
   "source_files": [
     "alerts_log.csv",
     "earnings_calendar.json"
@@ -8,10 +8,6 @@
   "data": {
     "alerts": [],
     "earnings_calendar": [
-      {
-        "symbol": "ORCL",
-        "earnings_date": "2026-12-14"
-      },
       {
         "symbol": "MU",
         "earnings_date": "2026-12-17"
@@ -291,6 +287,10 @@
       {
         "symbol": "UEC",
         "earnings_date": "2027-03-09"
+      },
+      {
+        "symbol": "ORCL",
+        "earnings_date": "2027-03-11"
       },
       {
         "symbol": "ADBE",
