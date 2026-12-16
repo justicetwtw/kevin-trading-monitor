@@ -36,6 +36,7 @@
     "us_eod": true
   },
   "2026-12-17": {
-    "tw_close": true
+    "tw_close": true,
+    "us_premarket": true
   }
 }
