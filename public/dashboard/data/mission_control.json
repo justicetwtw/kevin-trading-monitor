@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T18:15:18.293973+08:00",
+  "generated_at": "2026-12-17T01:28:54.545466+08:00",
   "source_files": [
     "position_snapshot.json",
     "drawdown_history.json",
@@ -29,7 +29,7 @@
       "tracked_theme_count": 3,
       "tracked_thesis_count": 3,
       "allocation_candidate_count": 4,
-      "needs_attention_count": 8
+      "needs_attention_count": 9
     },
     "attention": [
       {
@@ -76,6 +76,13 @@
       },
       {
         "severity": "P1",
+        "category": "source_health",
+        "symbol": null,
+        "title": "Trump monitor health is stale",
+        "detail": "Last verified check is approximately 8.2 hours old."
+      },
+      {
+        "severity": "P1",
         "category": "system_health",
         "symbol": null,
         "title": "Position workflow has not published a safe health snapshot",
@@ -111,7 +118,7 @@
       "source": null,
       "latest_post_at": null,
       "checked_at": "2026-12-16T09:16:26.520450+00:00",
-      "health_age_hours": 1.0,
+      "health_age_hours": 8.2,
       "attempts": [
         {
           "status": "unavailable",
@@ -388,7 +395,7 @@
     ],
     "focus_engine": {
       "schema_version": 1,
-      "generated_at": "2026-12-16T10:15:18.293953+00:00",
+      "generated_at": "2026-12-16T17:28:54.545446+00:00",
       "enabled": false,
       "mode": "shadow",
       "reason": "FOCUS_ENGINE_ENABLED != 1; shadow engine not displayed",
