@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T00:55:00.753793+08:00",
+  "generated_at": "2026-12-16T10:31:41.377702+08:00",
   "source_files": [
     "position_snapshot.json",
     "drawdown_history.json",
@@ -22,7 +22,7 @@
       "position_workflow_status": null,
       "trump_monitor_status": "unavailable",
       "trump_monitor_source": null,
-      "trump_monitor_checked_at": "2026-12-15T01:23:56.378547+00:00",
+      "trump_monitor_checked_at": "2026-12-15T20:27:12.089240+00:00",
       "estimated_account_value": null,
       "snapshot_at": null,
       "snapshot_age_hours": null,
@@ -79,7 +79,7 @@
         "category": "source_health",
         "symbol": null,
         "title": "Trump monitor health is stale",
-        "detail": "Last verified check is approximately 15.5 hours old."
+        "detail": "Last verified check is approximately 6.1 hours old."
       },
       {
         "severity": "P1",
@@ -117,8 +117,8 @@
       "status": "unavailable",
       "source": null,
       "latest_post_at": null,
-      "checked_at": "2026-12-15T01:23:56.378547+00:00",
-      "health_age_hours": 15.5,
+      "checked_at": "2026-12-15T20:27:12.089240+00:00",
+      "health_age_hours": 6.1,
       "attempts": [
         {
           "status": "unavailable",
@@ -395,7 +395,7 @@
     ],
     "focus_engine": {
       "schema_version": 1,
-      "generated_at": "2026-12-15T16:55:00.753774+00:00",
+      "generated_at": "2026-12-16T02:31:41.377682+00:00",
       "enabled": false,
       "mode": "shadow",
       "reason": "FOCUS_ENGINE_ENABLED != 1; shadow engine not displayed",
