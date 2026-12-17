@@ -36,6 +36,7 @@
     "tw_open": true
   },
   "2026-12-18": {
-    "us_premarket": true
+    "us_premarket": true,
+    "us_midday": true
   }
 }
