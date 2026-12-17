@@ -1,107 +1,6 @@
 {
   "schema_version": 1,
   "sessions": {
-    "us_open:2026-11-25": {
-      "schema_version": 1,
-      "brief_type": "us_open",
-      "session_date_et": "2026-11-25",
-      "session_key": "us_open:2026-11-25",
-      "expected_at_taipei": "2026-11-25T22:30:00+08:00",
-      "workflow_started_at": "2026-11-25T23:33:30Z",
-      "runner_started_at": "2026-11-26T07:34:24.284453+08:00",
-      "generation_started_at": null,
-      "generation_finished_at": null,
-      "sent_at": null,
-      "lateness_minutes": 544,
-      "schedule_source": "3 15 * * 1-5",
-      "workflow_run_id": "45722276309",
-      "workflow_attempt_id": "45722276309:1",
-      "delivery_state": "skipped",
-      "status": "expired",
-      "stage_code": "schedule_delay",
-      "observed_attempts": [
-        {
-          "at": "2026-11-26T06:41:53.892236+08:00",
-          "outcome": "expired_miss",
-          "stage_code": "schedule_delay",
-          "status": "expired",
-          "lateness_minutes": 491,
-          "workflow_run_id": "45715339045",
-          "schedule_source": "32 13 * * 1-5",
-          "workflow_started_at": "2026-11-25T22:41:18Z"
-        },
-        {
-          "at": "2026-11-26T06:45:14.876231+08:00",
-          "outcome": "expired_miss",
-          "stage_code": "schedule_delay",
-          "status": "expired",
-          "lateness_minutes": 495,
-          "workflow_run_id": "45715749716",
-          "schedule_source": "39 13 * * 1-5",
-          "workflow_started_at": "2026-11-25T22:44:18Z"
-        },
-        {
-          "at": "2026-11-26T06:49:54.542087+08:00",
-          "outcome": "expired_miss",
-          "stage_code": "schedule_delay",
-          "status": "expired",
-          "lateness_minutes": 499,
-          "workflow_run_id": "45716384981",
-          "schedule_source": "48 13 * * 1-5",
-          "workflow_started_at": "2026-11-25T22:48:58Z"
-        },
-        {
-          "at": "2026-11-26T07:00:58.091935+08:00",
-          "outcome": "expired_miss",
-          "stage_code": "schedule_delay",
-          "status": "expired",
-          "lateness_minutes": 510,
-          "workflow_run_id": "45717840394",
-          "schedule_source": "3 14 * * 1-5",
-          "workflow_started_at": "2026-11-25T23:00:08Z"
-        },
-        {
-          "at": "2026-11-26T07:11:52.636894+08:00",
-          "outcome": "expired_miss",
-          "stage_code": "schedule_delay",
-          "status": "expired",
-          "lateness_minutes": 521,
-          "workflow_run_id": "45719344758",
-          "schedule_source": "32 14 * * 1-5",
-          "workflow_started_at": "2026-11-25T23:11:09Z"
-        },
-        {
-          "at": "2026-11-26T07:16:47.142242+08:00",
-          "outcome": "expired_miss",
-          "stage_code": "schedule_delay",
-          "status": "expired",
-          "lateness_minutes": 526,
-          "workflow_run_id": "45719975559",
-          "schedule_source": "39 14 * * 1-5",
-          "workflow_started_at": "2026-11-25T23:15:53Z"
-        },
-        {
-          "at": "2026-11-26T07:19:17.870921+08:00",
-          "outcome": "expired_miss",
-          "stage_code": "schedule_delay",
-          "status": "expired",
-          "lateness_minutes": 529,
-          "workflow_run_id": "45720345820",
-          "schedule_source": "48 14 * * 1-5",
-          "workflow_started_at": "2026-11-25T23:18:40Z"
-        },
-        {
-          "at": "2026-11-26T07:34:24.614140+08:00",
-          "outcome": "expired_miss",
-          "stage_code": "schedule_delay",
-          "status": "expired",
-          "lateness_minutes": 544,
-          "workflow_run_id": "45722276309",
-          "schedule_source": "3 15 * * 1-5",
-          "workflow_started_at": "2026-11-25T23:33:30Z"
-        }
-      ]
-    },
     "us_open:2026-11-26": {
       "schema_version": 1,
       "brief_type": "us_open",
@@ -1395,6 +1294,26 @@
           "workflow_started_at": "2026-12-16T22:35:01Z"
         }
       ]
+    },
+    "us_open:2026-12-17": {
+      "schema_version": 1,
+      "brief_type": "us_open",
+      "session_date_et": "2026-12-17",
+      "session_key": "us_open:2026-12-17",
+      "expected_at_taipei": "2026-12-17T22:30:00+08:00",
+      "workflow_started_at": "2026-12-17T18:35:35Z",
+      "runner_started_at": "2026-12-18T02:36:23.960856+08:00",
+      "generation_started_at": "2026-12-18T02:36:24.372493+08:00",
+      "generation_finished_at": "2026-12-18T02:36:44.218535+08:00",
+      "sent_at": null,
+      "lateness_minutes": 246,
+      "schedule_source": "32 13 * * 1-5",
+      "workflow_run_id": "50127852243",
+      "workflow_attempt_id": "50127852243:1",
+      "delivery_state": "claimed",
+      "status": "intraday_recovery",
+      "stage_code": null,
+      "observed_attempts": []
     }
   }
 }
