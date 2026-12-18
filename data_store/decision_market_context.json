@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T02:32:33.499305+00:00",
+  "generated_at": "2026-12-18T01:32:41.690589+00:00",
   "status": "healthy",
   "rows": [
     {
@@ -9,7 +9,7 @@
       "current_price": 630.440002,
       "as_of": "2026-12-16T00:00:00-05:00",
       "source": "yfinance_delayed_public_market_data",
-      "sample_count": 251,
+      "sample_count": 250,
       "return_1m": 0.154652,
       "return_3m": -0.294502,
       "return_6m": -0.27534,
@@ -27,7 +27,7 @@
       "current_price": 801.789978,
       "as_of": "2026-12-16T00:00:00-05:00",
       "source": "yfinance_delayed_public_market_data",
-      "sample_count": 251,
+      "sample_count": 250,
       "return_1m": 0.115115,
       "return_3m": -0.179754,
       "return_6m": -0.231406,
@@ -45,7 +45,7 @@
       "current_price": 123.279999,
       "as_of": "2026-12-16T00:00:00-05:00",
       "source": "yfinance_delayed_public_market_data",
-      "sample_count": 251,
+      "sample_count": 250,
       "return_1m": -0.210452,
       "return_3m": -0.43795,
       "return_6m": -0.397606,
@@ -63,7 +63,7 @@
       "current_price": 92.010002,
       "as_of": "2026-12-16T00:00:00-05:00",
       "source": "yfinance_delayed_public_market_data",
-      "sample_count": 251,
+      "sample_count": 250,
       "return_1m": -0.09026,
       "return_3m": -0.544051,
       "return_6m": -0.624219,
