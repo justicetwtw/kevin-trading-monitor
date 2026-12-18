@@ -1373,6 +1373,16 @@
           "workflow_run_id": "50369007902",
           "schedule_source": "39 14 * * 1-5",
           "workflow_started_at": "2026-12-18T19:13:49Z"
+        },
+        {
+          "at": "2026-12-19T03:17:00.001641+08:00",
+          "outcome": "ambiguous_repeat",
+          "stage_code": "ambiguous_delivery",
+          "status": null,
+          "lateness_minutes": null,
+          "workflow_run_id": "50369416223",
+          "schedule_source": "48 14 * * 1-5",
+          "workflow_started_at": "2026-12-18T19:16:04Z"
         }
       ]
     }
