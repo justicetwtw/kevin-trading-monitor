@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T21:38:36.215933+08:00",
+  "generated_at": "2026-12-18T10:33:51.129637+08:00",
   "source_files": [
     "position_snapshot.json",
     "drawdown_history.json",
@@ -22,14 +22,14 @@
       "position_workflow_status": null,
       "trump_monitor_status": "unavailable",
       "trump_monitor_source": null,
-      "trump_monitor_checked_at": "2026-12-17T06:55:53.683223+00:00",
+      "trump_monitor_checked_at": "2026-12-18T01:39:49.955284+00:00",
       "estimated_account_value": null,
       "snapshot_at": null,
       "snapshot_age_hours": null,
       "tracked_theme_count": 3,
       "tracked_thesis_count": 3,
       "allocation_candidate_count": 4,
-      "needs_attention_count": 9
+      "needs_attention_count": 8
     },
     "attention": [
       {
@@ -76,13 +76,6 @@
       },
       {
         "severity": "P1",
-        "category": "source_health",
-        "symbol": null,
-        "title": "Trump monitor health is stale",
-        "detail": "Last verified check is approximately 6.7 hours old."
-      },
-      {
-        "severity": "P1",
         "category": "system_health",
         "symbol": null,
         "title": "Position workflow has not published a safe health snapshot",
@@ -117,8 +110,8 @@
       "status": "unavailable",
       "source": null,
       "latest_post_at": null,
-      "checked_at": "2026-12-17T06:55:53.683223+00:00",
-      "health_age_hours": 6.7,
+      "checked_at": "2026-12-18T01:39:49.955284+00:00",
+      "health_age_hours": 0.9,
       "attempts": [
         {
           "status": "unavailable",
@@ -333,8 +326,8 @@
         "total_score": null,
         "coverage": 0.6,
         "action_band": null,
-        "ivr": 0.1,
-        "ivp": 2.0,
+        "ivr": 60.6,
+        "ivp": 32.9,
         "options_status": "ok",
         "not_a_trade_signal": true
       },
@@ -351,8 +344,8 @@
         "total_score": null,
         "coverage": 0.6,
         "action_band": null,
-        "ivr": 0.4,
-        "ivp": 1.3,
+        "ivr": 71.6,
+        "ivp": 88.8,
         "options_status": "ok",
         "not_a_trade_signal": true
       },
@@ -395,7 +388,7 @@
     ],
     "focus_engine": {
       "schema_version": 1,
-      "generated_at": "2026-12-17T13:38:36.215910+00:00",
+      "generated_at": "2026-12-18T02:33:51.129619+00:00",
       "enabled": false,
       "mode": "shadow",
       "reason": "FOCUS_ENGINE_ENABLED != 1; shadow engine not displayed",
