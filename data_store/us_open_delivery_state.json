@@ -1310,10 +1310,21 @@
       "schedule_source": "32 13 * * 1-5",
       "workflow_run_id": "50359125284",
       "workflow_attempt_id": "50359125284:1",
-      "delivery_state": "claimed",
+      "delivery_state": "ambiguous",
       "status": "intraday_recovery",
-      "stage_code": null,
-      "observed_attempts": []
+      "stage_code": "ambiguous_delivery",
+      "observed_attempts": [
+        {
+          "at": "2026-12-19T02:20:37.941949+08:00",
+          "outcome": "send_ambiguous",
+          "stage_code": "ambiguous_delivery",
+          "status": "intraday_recovery",
+          "lateness_minutes": 230,
+          "workflow_run_id": "50359125284",
+          "schedule_source": "32 13 * * 1-5",
+          "workflow_started_at": "2026-12-18T18:19:32Z"
+        }
+      ]
     }
   }
 }
