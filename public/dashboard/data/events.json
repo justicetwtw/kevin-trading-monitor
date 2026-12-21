@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T10:25:51.286944+08:00",
+  "generated_at": "2026-12-21T23:57:20.417325+08:00",
   "source_files": [
     "alerts_log.csv",
     "earnings_calendar.json"
@@ -22,10 +22,6 @@
       },
       {
         "symbol": "RTX",
-        "earnings_date": "2027-01-26"
-      },
-      {
-        "symbol": "GLW",
         "earnings_date": "2027-01-26"
       },
       {
@@ -54,6 +50,10 @@
       },
       {
         "symbol": "APH",
+        "earnings_date": "2027-01-27"
+      },
+      {
+        "symbol": "GLW",
         "earnings_date": "2027-01-27"
       },
       {
