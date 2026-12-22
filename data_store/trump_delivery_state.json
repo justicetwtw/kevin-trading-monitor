@@ -61444,12 +61444,12 @@
       "post_id": "117780230026294345",
       "created_at": "2026-12-13T17:41:25.702Z",
       "source": "cnn_historical_archive",
-      "delivery_state": "claimed",
+      "delivery_state": "sent",
       "claimed_at": "2026-12-22T21:18:32.282393+00:00",
-      "resolved_at": null,
+      "resolved_at": "2026-12-22T21:18:35.666877+00:00",
       "run_id": "51171759780",
       "workflow_attempt_id": "51171759780:1",
-      "stage_code": "claimed_before_send"
+      "stage_code": "resolved_sent"
     },
     "117780226243630053": {
       "post_id": "117780226243630053",
