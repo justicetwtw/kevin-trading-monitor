@@ -1325,15 +1325,26 @@
       "runner_started_at": "2026-12-23T04:00:14.303370+08:00",
       "generation_started_at": "2026-12-23T04:00:14.502653+08:00",
       "generation_finished_at": "2026-12-23T04:00:33.322926+08:00",
-      "sent_at": null,
+      "sent_at": "2026-12-23T04:00:36.521931+08:00",
       "lateness_minutes": 330,
       "schedule_source": "32 13 * * 1-5",
       "workflow_run_id": "51155715212",
       "workflow_attempt_id": "51155715212:1",
-      "delivery_state": "claimed",
+      "delivery_state": "sent",
       "status": "intraday_recovery",
       "stage_code": null,
-      "observed_attempts": []
+      "observed_attempts": [
+        {
+          "at": "2026-12-23T04:00:36.522129+08:00",
+          "outcome": "sent",
+          "stage_code": null,
+          "status": "intraday_recovery",
+          "lateness_minutes": 330,
+          "workflow_run_id": "51155715212",
+          "schedule_source": "32 13 * * 1-5",
+          "workflow_started_at": "2026-12-22T19:59:24Z"
+        }
+      ]
     }
   }
 }
