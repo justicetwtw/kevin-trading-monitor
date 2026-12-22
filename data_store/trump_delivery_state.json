@@ -61455,12 +61455,12 @@
       "post_id": "117780226243630053",
       "created_at": "2026-12-13T17:40:27.984Z",
       "source": "cnn_historical_archive",
-      "delivery_state": "claimed",
+      "delivery_state": "sent",
       "claimed_at": "2026-12-22T21:18:23.997984+00:00",
-      "resolved_at": null,
+      "resolved_at": "2026-12-22T21:18:29.858341+00:00",
       "run_id": "51171759780",
       "workflow_attempt_id": "51171759780:1",
-      "stage_code": "claimed_before_send"
+      "stage_code": "resolved_sent"
     },
     "117780218094948893": {
       "post_id": "117780218094948893",
