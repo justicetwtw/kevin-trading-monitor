@@ -61499,12 +61499,12 @@
       "post_id": "117776436242262379",
       "created_at": "2026-12-13T01:36:37.152Z",
       "source": "cnn_historical_archive",
-      "delivery_state": "claimed",
+      "delivery_state": "sent",
       "claimed_at": "2026-12-22T21:18:01.049505+00:00",
-      "resolved_at": null,
+      "resolved_at": "2026-12-22T21:18:04.392815+00:00",
       "run_id": "51171759780",
       "workflow_attempt_id": "51171759780:1",
-      "stage_code": "claimed_before_send"
+      "stage_code": "resolved_sent"
     },
     "117776407512352810": {
       "post_id": "117776407512352810",
