@@ -61037,12 +61037,12 @@
       "post_id": "117808653204575236",
       "created_at": "2026-12-18T18:09:48.984Z",
       "source": "cnn_historical_archive",
-      "delivery_state": "claimed",
+      "delivery_state": "sent",
       "claimed_at": "2026-12-23T01:29:03.047055+00:00",
-      "resolved_at": null,
+      "resolved_at": "2026-12-23T01:29:06.390102+00:00",
       "run_id": "51218147993",
       "workflow_attempt_id": "51218147993:1",
-      "stage_code": "claimed_before_send"
+      "stage_code": "resolved_sent"
     },
     "117808651866525796": {
       "post_id": "117808651866525796",
