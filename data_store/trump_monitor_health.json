@@ -1,7 +1,7 @@
 {
-  "status": "unavailable",
-  "source": null,
-  "latest_post_at": null,
+  "status": "healthy",
+  "source": "cnn_historical_archive",
+  "latest_post_at": "2026-12-23T14:24:40.994000+00:00",
   "attempts": [
     {
       "status": "unavailable",
@@ -14,32 +14,32 @@
     },
     {
       "source": "cnn_historical_archive",
-      "raw_count": 38377,
+      "raw_count": 38512,
       "returned_count": 1000,
       "source_limit": 1000,
-      "status": "stale",
-      "latest_post_at": "2026-12-10T19:12:15.568000+00:00",
-      "error": "latest_post_too_old_for_live_monitor"
+      "status": "healthy",
+      "latest_post_at": "2026-12-23T14:24:40.994000+00:00",
+      "error": null
     }
   ],
-  "source_raw_count": 0,
-  "source_returned_count": 0,
+  "source_raw_count": 38512,
+  "source_returned_count": 1000,
   "source_limit": 1000,
-  "source_window_bounded": false,
+  "source_window_bounded": true,
   "capture_started_at": "2026-07-21T03:36:31.193788+00:00",
   "initial_backfill_hours": 24,
-  "eligible_count": 0,
+  "eligible_count": 1000,
   "timestamp_missing_count": 0,
-  "new_count": 0,
+  "new_count": 9,
   "archived_count": 0,
-  "delivered_count": 0,
-  "delivery_status": "source_unavailable",
+  "delivered_count": 9,
+  "delivery_status": "delivery_ambiguous",
   "delivery_requires_all_recipients": true,
-  "checked_at": "2026-12-22T16:00:38.648929+00:00",
+  "checked_at": "2026-12-23T20:37:06.757655+00:00",
   "capture_policy": "all_posts_replies_retruths_after_capture_checkpoint",
   "keyword_policy": "tier_is_metadata_and_notification_urgency_only",
   "source_completeness_verified": false,
-  "source_completeness_note": "No current source; completeness cannot be verified.",
+  "source_completeness_note": "Fresh mirror available; 100% parity with official Truth Social and recovery beyond the bounded source window are unverified.",
   "last_unavailable_notice_at": "2026-12-22T16:00:38.648909+00:00",
   "translation_status": "unavailable",
   "translation_provider": null,
@@ -48,5 +48,20 @@
   "translation_noop_count": 0,
   "translation_failed_count": 0,
   "translation_budget_exhausted_count": 0,
-  "translation_fidelity_mismatch_count": 0
+  "translation_fidelity_mismatch_count": 0,
+  "delivery_ambiguous_count": 0,
+  "delivery_failed_count": 0,
+  "delivery_blocked_count": 0,
+  "delivery_retried_from_archive_count": 0,
+  "delivery_unresolved_backlog_count": 17,
+  "delivery_pending_backlog_count": 0,
+  "delivery_failed_backlog_count": 0,
+  "delivery_archive_missing_failed_count": 0,
+  "delivery_ledger_counts": {
+    "pending": 0,
+    "failed": 0,
+    "ambiguous": 3,
+    "claimed": 14,
+    "sent": 5810
+  }
 }
