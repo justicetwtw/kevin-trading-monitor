@@ -61279,12 +61279,12 @@
       "post_id": "117798654165952652",
       "created_at": "2026-12-16T23:46:55.763Z",
       "source": "cnn_historical_archive",
-      "delivery_state": "claimed",
+      "delivery_state": "sent",
       "claimed_at": "2026-12-23T01:27:00.638610+00:00",
-      "resolved_at": null,
+      "resolved_at": "2026-12-23T01:27:03.687532+00:00",
       "run_id": "51218147993",
       "workflow_attempt_id": "51218147993:1",
-      "stage_code": "claimed_before_send"
+      "stage_code": "resolved_sent"
     },
     "117798650705900310": {
       "post_id": "117798650705900310",
