@@ -61026,12 +61026,12 @@
       "post_id": "117812900896124665",
       "created_at": "2026-12-19T12:10:03.615Z",
       "source": "cnn_historical_archive",
-      "delivery_state": "claimed",
+      "delivery_state": "sent",
       "claimed_at": "2026-12-23T01:29:08.434034+00:00",
-      "resolved_at": null,
+      "resolved_at": "2026-12-23T01:29:11.754017+00:00",
       "run_id": "51218147993",
       "workflow_attempt_id": "51218147993:1",
-      "stage_code": "claimed_before_send"
+      "stage_code": "resolved_sent"
     },
     "117808653204575236": {
       "post_id": "117808653204575236",
