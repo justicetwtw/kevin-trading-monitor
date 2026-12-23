@@ -61862,12 +61862,12 @@
       "post_id": "117833545799425812",
       "created_at": "2026-12-23T03:40:19.839Z",
       "source": "cnn_historical_archive",
-      "delivery_state": "pending",
-      "claimed_at": null,
+      "delivery_state": "claimed",
+      "claimed_at": "2026-12-23T15:08:20.021891+00:00",
       "resolved_at": null,
-      "run_id": "51276476714",
-      "workflow_attempt_id": "51276476714:1",
-      "stage_code": "captured_pending"
+      "run_id": "51363898416",
+      "workflow_attempt_id": "51363898416:1",
+      "stage_code": "claimed_before_send"
     },
     "117833543086869071": {
       "post_id": "117833543086869071",
