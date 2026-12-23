@@ -61796,12 +61796,12 @@
       "post_id": "117833556974797771",
       "created_at": "2026-12-23T03:43:10.362Z",
       "source": "cnn_historical_archive",
-      "delivery_state": "pending",
-      "claimed_at": null,
+      "delivery_state": "claimed",
+      "claimed_at": "2026-12-23T15:08:50.164126+00:00",
       "resolved_at": null,
-      "run_id": "51276476714",
-      "workflow_attempt_id": "51276476714:1",
-      "stage_code": "captured_pending"
+      "run_id": "51363898416",
+      "workflow_attempt_id": "51363898416:1",
+      "stage_code": "claimed_before_send"
     },
     "117833552994311369": {
       "post_id": "117833552994311369",
