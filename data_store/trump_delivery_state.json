@@ -60630,12 +60630,12 @@
       "post_id": "117822458981289735",
       "created_at": "2026-12-21T04:40:48.419Z",
       "source": "cnn_historical_archive",
-      "delivery_state": "claimed",
+      "delivery_state": "sent",
       "claimed_at": "2026-12-23T07:34:20.447012+00:00",
-      "resolved_at": null,
+      "resolved_at": "2026-12-23T07:34:23.665305+00:00",
       "run_id": "51276476714",
       "workflow_attempt_id": "51276476714:1",
-      "stage_code": "claimed_before_send"
+      "stage_code": "resolved_sent"
     },
     "117822457137348739": {
       "post_id": "117822457137348739",
