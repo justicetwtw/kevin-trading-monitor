@@ -60740,12 +60740,12 @@
       "post_id": "117821266067331382",
       "created_at": "2026-12-20T23:37:25.997Z",
       "source": "cnn_historical_archive",
-      "delivery_state": "pending",
-      "claimed_at": null,
+      "delivery_state": "claimed",
+      "claimed_at": "2026-12-23T07:33:19.631071+00:00",
       "resolved_at": null,
-      "run_id": "51171759780",
-      "workflow_attempt_id": "51171759780:1",
-      "stage_code": "captured_pending"
+      "run_id": "51276476714",
+      "workflow_attempt_id": "51276476714:1",
+      "stage_code": "claimed_before_send"
     },
     "117821240624064266": {
       "post_id": "117821240624064266",
