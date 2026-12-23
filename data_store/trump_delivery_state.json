@@ -60784,12 +60784,12 @@
       "post_id": "117820795365358354",
       "created_at": "2026-12-20T21:37:43.654Z",
       "source": "cnn_historical_archive",
-      "delivery_state": "claimed",
+      "delivery_state": "sent",
       "claimed_at": "2026-12-23T07:32:55.473170+00:00",
-      "resolved_at": null,
+      "resolved_at": "2026-12-23T07:32:58.751548+00:00",
       "run_id": "51276476714",
       "workflow_attempt_id": "51276476714:1",
-      "stage_code": "claimed_before_send"
+      "stage_code": "resolved_sent"
     },
     "117820720338818314": {
       "post_id": "117820720338818314",
