@@ -60707,12 +60707,12 @@
       "post_id": "117822033297257042",
       "created_at": "2026-12-21T02:52:32.996Z",
       "source": "cnn_historical_archive",
-      "delivery_state": "claimed",
+      "delivery_state": "sent",
       "claimed_at": "2026-12-23T07:33:39.313974+00:00",
-      "resolved_at": null,
+      "resolved_at": "2026-12-23T07:33:42.748434+00:00",
       "run_id": "51276476714",
       "workflow_attempt_id": "51276476714:1",
-      "stage_code": "claimed_before_send"
+      "stage_code": "resolved_sent"
     },
     "117822009452750284": {
       "post_id": "117822009452750284",
