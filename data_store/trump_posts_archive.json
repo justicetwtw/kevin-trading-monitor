@@ -96313,5 +96313,88 @@
       }
     },
     "captured_at": "2026-12-23T20:36:01.225980+00:00"
+  },
+  "117838297741606497": {
+    "id": "117838297741606497",
+    "created_at": "2026-12-23T23:48:48.723Z",
+    "url": "https://truthsocial.com/@realDonaldTrump/117838297741606497",
+    "text": "Thank you for buying Boeing — A Great American Company! President DONALD J. TRUMP",
+    "activity_type": "post",
+    "source": "cnn_historical_archive",
+    "original_account": null,
+    "media_count": 0,
+    "tier": "tier3",
+    "matched_keywords": {
+      "tier1": {},
+      "tier2": {}
+    },
+    "captured_at": "2026-12-24T00:44:01.024775+00:00"
+  },
+  "117838247318597289": {
+    "id": "117838247318597289",
+    "created_at": "2026-12-23T23:35:59.329Z",
+    "url": "https://truthsocial.com/@realDonaldTrump/117838247318597289",
+    "text": "The Biggest Problem we have isn't China, it's the Fed, and their ridiculous Interest Rate hikes! We should have the lowest Interest Rates anywhere in the World, and we would quickly reduce our Debt and Costs. President DONALD J. TRUMP",
+    "activity_type": "post",
+    "source": "cnn_historical_archive",
+    "original_account": null,
+    "media_count": 0,
+    "tier": "tier1",
+    "matched_keywords": {
+      "tier1": {
+        "fed_intervention": [
+          "Fed"
+        ]
+      },
+      "tier2": {
+        "trade_general": [
+          "China"
+        ]
+      }
+    },
+    "captured_at": "2026-12-24T00:44:01.024871+00:00"
+  },
+  "117838237324657769": {
+    "id": "117838237324657769",
+    "created_at": "2026-12-23T23:33:26.832Z",
+    "url": "https://truthsocial.com/@realDonaldTrump/117838237324657769",
+    "text": "The Christmas Ceasefire between Russia and Ukraine (which both sides agreed to upon my request!) is in effect NOW, and will continue through December 26th. This will be the FIRST Christmas Ceasefire, and the longest Holiday Pause in fighting, since this terrible War began nearly 5 years ago.Today marks an important step forward toward PEACE, and a wonderful Christmas gift for millions of families in Russia and Ukraine. Many families will also be celebrating Christmas together again with their loved ones who returned home last week in the largest prisoner exchange of the War. I expect both sides to fully honor their commitments, and hope that we can build on this progress with the upcoming New Year's and Orthodox Christmas Ceasefires and, ultimately, bring this terrible War to an END.MERRY CHRISTMAS TO ALL! President DONALD J. TRUMP",
+    "activity_type": "post",
+    "source": "cnn_historical_archive",
+    "original_account": null,
+    "media_count": 0,
+    "tier": "tier1",
+    "matched_keywords": {
+      "tier1": {
+        "war_escalation": [
+          "war"
+        ],
+        "fed_intervention": [
+          "fire"
+        ]
+      },
+      "tier2": {
+        "tech_broad": [
+          "AI"
+        ]
+      }
+    },
+    "captured_at": "2026-12-24T00:44:01.024971+00:00"
+  },
+  "117837976506616897": {
+    "id": "117837976506616897",
+    "created_at": "2026-12-23T22:27:07.066Z",
+    "url": "https://truthsocial.com/@realDonaldTrump/117837976506616897",
+    "text": "President Donald J. Trump signs the Farm, Food, and National Security Act of 2026: https://www.youtube.com/watch?v=OM8uxnfCqwo",
+    "activity_type": "post",
+    "source": "cnn_historical_archive",
+    "original_account": null,
+    "media_count": 0,
+    "tier": "tier3",
+    "matched_keywords": {
+      "tier1": {},
+      "tier2": {}
+    },
+    "captured_at": "2026-12-24T00:44:01.025035+00:00"
   }
 }
