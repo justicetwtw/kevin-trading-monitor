@@ -96449,5 +96449,25 @@
       "tier2": {}
     },
     "captured_at": "2026-12-25T05:43:57.380214+00:00"
+  },
+  "117846600589294507": {
+    "id": "117846600589294507",
+    "created_at": "2026-12-25T11:00:20.123Z",
+    "url": "https://truthsocial.com/@realDonaldTrump/117846600589294507",
+    "text": "Witkoff, Kushner oversee Russia-Ukraine prisoner exchange: https://abcnews.com/International/witkoff-kushner-land-belarus-ahead-russia-ukraine-prisoner/story?utm_source=twitter&utm_medium=social&utm_campaign=dhtwitter&utm_content=null&id=138966597",
+    "activity_type": "post",
+    "source": "cnn_historical_archive",
+    "original_account": null,
+    "media_count": 0,
+    "tier": "tier2",
+    "matched_keywords": {
+      "tier1": {},
+      "tier2": {
+        "tech_broad": [
+          "AI"
+        ]
+      }
+    },
+    "captured_at": "2026-12-25T12:38:49.918979+00:00"
   }
 }
