@@ -96428,5 +96428,26 @@
       "tier2": {}
     },
     "captured_at": "2026-12-24T14:25:38.216537+00:00"
+  },
+  "117844033745177599": {
+    "id": "117844033745177599",
+    "created_at": "2026-12-25T00:07:33.190Z",
+    "url": "https://truthsocial.com/@realDonaldTrump/117844033745177599",
+    "text": "I have just signed documents imposing a 100% Tariff on Anthracite Coal Imports that will make our coal mines BOOM, while at the same time providing additional National Security. Merry Christmas and a Happy New Year to our great U.S. Coal Miners. President DONALD J. TRUMP",
+    "activity_type": "post",
+    "source": "cnn_historical_archive",
+    "original_account": null,
+    "media_count": 0,
+    "tier": "tier1",
+    "matched_keywords": {
+      "tier1": {
+        "tariff": [
+          "tariff",
+          "100%"
+        ]
+      },
+      "tier2": {}
+    },
+    "captured_at": "2026-12-25T05:43:57.380214+00:00"
   }
 }
