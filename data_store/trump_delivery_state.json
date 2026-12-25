@@ -62082,12 +62082,12 @@
       "post_id": "117848366409136527",
       "created_at": "2026-12-25T18:29:24.397Z",
       "source": "cnn_historical_archive",
-      "delivery_state": "claimed",
+      "delivery_state": "sent",
       "claimed_at": "2026-12-25T18:59:53.569193+00:00",
-      "resolved_at": null,
+      "resolved_at": "2026-12-25T18:59:56.085412+00:00",
       "run_id": "51832840469",
       "workflow_attempt_id": "51832840469:1",
-      "stage_code": "claimed_before_send"
+      "stage_code": "resolved_sent"
     },
     "117848364614888566": {
       "post_id": "117848364614888566",
