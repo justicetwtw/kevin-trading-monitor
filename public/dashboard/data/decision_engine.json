@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T14:11:09.889826+00:00",
+  "generated_at": "2026-12-26T03:13:43.894092+00:00",
   "readiness_counts": {
     "not_decision_grade": 3,
     "re_underwrite": 1
@@ -54,8 +54,8 @@
         "defined_risk_options"
       ],
       "options_status": "ok",
-      "ivr": 50.6,
-      "ivp": 15.9,
+      "ivr": 51.1,
+      "ivp": 16.5,
       "regime": "neutral",
       "missing_inputs": [
         "catalyst_not_future",
@@ -113,8 +113,8 @@
         "defined_risk_options"
       ],
       "options_status": "ok",
-      "ivr": 61.1,
-      "ivp": 80.9,
+      "ivr": 61.9,
+      "ivp": 82.3,
       "regime": "neutral",
       "missing_inputs": [
         "catalyst_not_future",
@@ -328,7 +328,7 @@
   "market_context_health": {
     "status": "healthy",
     "stale": false,
-    "generated_at": "2026-12-25T02:39:23.439364+00:00",
+    "generated_at": "2026-12-26T02:26:07.223260+00:00",
     "unavailable_count": 0,
     "partial_count": 0,
     "contract": "market_context_only_not_valuation_or_trade_instruction"
