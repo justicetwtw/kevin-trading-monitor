@@ -62143,6 +62143,28 @@
       "run_id": "51832840469",
       "workflow_attempt_id": "51832840469:1",
       "stage_code": "resolved_sent"
+    },
+    "117850112674299642": {
+      "post_id": "117850112674299642",
+      "created_at": "2026-12-26T01:53:30.288Z",
+      "source": "cnn_historical_archive",
+      "delivery_state": "pending",
+      "claimed_at": null,
+      "resolved_at": null,
+      "run_id": "51887966778",
+      "workflow_attempt_id": "51887966778:1",
+      "stage_code": "captured_pending"
+    },
+    "117849843840720612": {
+      "post_id": "117849843840720612",
+      "created_at": "2026-12-26T00:45:08.214Z",
+      "source": "cnn_historical_archive",
+      "delivery_state": "pending",
+      "claimed_at": null,
+      "resolved_at": null,
+      "run_id": "51887966778",
+      "workflow_attempt_id": "51887966778:1",
+      "stage_code": "captured_pending"
     }
   }
 }
