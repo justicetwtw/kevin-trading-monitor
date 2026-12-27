@@ -96644,5 +96644,73 @@
       "tier2": {}
     },
     "captured_at": "2026-12-27T02:28:22.307959+00:00"
+  },
+  "117859999775928727": {
+    "id": "117859999775928727",
+    "created_at": "2026-12-27T19:47:55.486Z",
+    "url": "https://truthsocial.com/@realDonaldTrump/117859999775928727",
+    "text": "",
+    "activity_type": "post",
+    "source": "cnn_historical_archive",
+    "original_account": null,
+    "media_count": 0,
+    "tier": "tier3",
+    "matched_keywords": {
+      "tier1": {},
+      "tier2": {}
+    },
+    "captured_at": "2026-12-27T20:33:43.210121+00:00"
+  },
+  "117859999398720037": {
+    "id": "117859999398720037",
+    "created_at": "2026-12-27T19:47:49.731Z",
+    "url": "https://truthsocial.com/@realDonaldTrump/117859999398720037",
+    "text": "",
+    "activity_type": "post",
+    "source": "cnn_historical_archive",
+    "original_account": null,
+    "media_count": 0,
+    "tier": "tier3",
+    "matched_keywords": {
+      "tier1": {},
+      "tier2": {}
+    },
+    "captured_at": "2026-12-27T20:33:43.210156+00:00"
+  },
+  "117859658060474633": {
+    "id": "117859658060474633",
+    "created_at": "2026-12-27T18:21:01.322Z",
+    "url": "https://truthsocial.com/@realDonaldTrump/117859658060474633",
+    "text": "Iran says that their Nuclear Activity is \"stronger than before.\" What is that all about? President DJT",
+    "activity_type": "post",
+    "source": "cnn_historical_archive",
+    "original_account": null,
+    "media_count": 0,
+    "tier": "tier3",
+    "matched_keywords": {
+      "tier1": {},
+      "tier2": {}
+    },
+    "captured_at": "2026-12-27T20:33:43.210593+00:00"
+  },
+  "117859348987577600": {
+    "id": "117859348987577600",
+    "created_at": "2026-12-27T17:02:25.244Z",
+    "url": "https://truthsocial.com/@realDonaldTrump/117859348987577600",
+    "text": "Biden and the Democrats imported hundreds of thousands of Somali SCAMMERS into our Country who have looted BILLIONS in Welfare Dollars from the American People, and who are sending this money back to Somalia where it routinely winds up in the hands of criminals, terrorists, and radical jihadists. To stop these scammers, and protect American National Security, I am directing my Administration to institute a BAN on these money transfers from the United States to Somalia known as \"remittances.\" This will soon be fully-implemented via an upcoming Executive Order. Thank you for your attention to this matter. President DONALD J. TRUMP",
+    "activity_type": "post",
+    "source": "cnn_historical_archive",
+    "original_account": null,
+    "media_count": 0,
+    "tier": "tier1",
+    "matched_keywords": {
+      "tier1": {
+        "currency": [
+          "dollar"
+        ]
+      },
+      "tier2": {}
+    },
+    "captured_at": "2026-12-27T20:33:43.210696+00:00"
   }
 }
