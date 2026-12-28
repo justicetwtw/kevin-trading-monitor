@@ -62335,12 +62335,12 @@
       "post_id": "117862667190548396",
       "created_at": "2026-12-28T07:06:17.003Z",
       "source": "cnn_historical_archive",
-      "delivery_state": "claimed",
+      "delivery_state": "sent",
       "claimed_at": "2026-12-28T16:32:56.972236+00:00",
-      "resolved_at": null,
+      "resolved_at": "2026-12-28T16:33:00.912686+00:00",
       "run_id": "52337418373",
       "workflow_attempt_id": "52337418373:1",
-      "stage_code": "claimed_before_send"
+      "stage_code": "resolved_sent"
     },
     "117862666468979481": {
       "post_id": "117862666468979481",
