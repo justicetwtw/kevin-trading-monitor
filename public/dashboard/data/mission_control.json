@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T11:13:43.421607+08:00",
+  "generated_at": "2026-12-29T01:06:23.919246+08:00",
   "source_files": [
     "position_snapshot.json",
     "drawdown_history.json",
@@ -22,7 +22,7 @@
       "position_workflow_status": null,
       "trump_monitor_status": "healthy",
       "trump_monitor_source": "cnn_historical_archive",
-      "trump_monitor_checked_at": "2026-12-26T03:07:00.559087+00:00",
+      "trump_monitor_checked_at": "2026-12-28T16:33:37.378555+00:00",
       "estimated_account_value": null,
       "snapshot_at": null,
       "snapshot_age_hours": null,
@@ -102,9 +102,9 @@
     "trump_monitor": {
       "status": "healthy",
       "source": "cnn_historical_archive",
-      "latest_post_at": "2026-12-26T01:53:30.288000+00:00",
-      "checked_at": "2026-12-26T03:07:00.559087+00:00",
-      "health_age_hours": 0.1,
+      "latest_post_at": "2026-12-28T16:00:20.098000+00:00",
+      "checked_at": "2026-12-28T16:33:37.378555+00:00",
+      "health_age_hours": 0.5,
       "attempts": [
         {
           "status": "unavailable",
@@ -117,22 +117,22 @@
         },
         {
           "source": "cnn_historical_archive",
-          "raw_count": 38529,
+          "raw_count": 38553,
           "returned_count": 1000,
           "source_limit": 1000,
           "status": "healthy",
-          "latest_post_at": "2026-12-26T01:53:30.288000+00:00",
+          "latest_post_at": "2026-12-28T16:00:20.098000+00:00",
           "error": null
         }
       ],
-      "source_raw_count": 38529,
+      "source_raw_count": 38553,
       "source_returned_count": 1000,
       "source_limit": 1000,
       "capture_started_at": "2026-07-21T03:36:31.193788+00:00",
       "initial_backfill_hours": 24,
       "eligible_count": 1000,
-      "new_count": 2,
-      "delivered_count": 2,
+      "new_count": 16,
+      "delivered_count": 16,
       "delivery_status": "delivery_ambiguous",
       "capture_policy": "all_posts_replies_retruths_after_capture_checkpoint",
       "keyword_policy": "tier_is_metadata_and_notification_urgency_only",
@@ -381,7 +381,7 @@
     ],
     "focus_engine": {
       "schema_version": 1,
-      "generated_at": "2026-12-26T03:13:43.421586+00:00",
+      "generated_at": "2026-12-28T17:06:23.919226+00:00",
       "enabled": false,
       "mode": "shadow",
       "reason": "FOCUS_ENGINE_ENABLED != 1; shadow engine not displayed",
