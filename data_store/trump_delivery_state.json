@@ -62368,12 +62368,12 @@
       "post_id": "117862664364562305",
       "created_at": "2026-12-28T07:05:33.882Z",
       "source": "cnn_historical_archive",
-      "delivery_state": "claimed",
+      "delivery_state": "sent",
       "claimed_at": "2026-12-28T16:32:42.393223+00:00",
-      "resolved_at": null,
+      "resolved_at": "2026-12-28T16:32:45.099387+00:00",
       "run_id": "52337418373",
       "workflow_attempt_id": "52337418373:1",
-      "stage_code": "claimed_before_send"
+      "stage_code": "resolved_sent"
     },
     "117862663724698314": {
       "post_id": "117862663724698314",
