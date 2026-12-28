@@ -62346,12 +62346,12 @@
       "post_id": "117862666468979481",
       "created_at": "2026-12-28T07:06:05.993Z",
       "source": "cnn_historical_archive",
-      "delivery_state": "claimed",
+      "delivery_state": "sent",
       "claimed_at": "2026-12-28T16:32:52.203805+00:00",
-      "resolved_at": null,
+      "resolved_at": "2026-12-28T16:32:54.895729+00:00",
       "run_id": "52337418373",
       "workflow_attempt_id": "52337418373:1",
-      "stage_code": "claimed_before_send"
+      "stage_code": "resolved_sent"
     },
     "117862664949740809": {
       "post_id": "117862664949740809",
