@@ -97070,5 +97070,51 @@
       }
     },
     "captured_at": "2026-12-28T16:32:05.555148+00:00"
+  },
+  "117866137126861663": {
+    "id": "117866137126861663",
+    "created_at": "2026-12-28T21:48:44.029Z",
+    "url": "https://truthsocial.com/@realDonaldTrump/117866137126861663",
+    "text": "",
+    "activity_type": "post",
+    "source": "cnn_historical_archive",
+    "original_account": null,
+    "media_count": 0,
+    "tier": "tier3",
+    "matched_keywords": {
+      "tier1": {},
+      "tier2": {}
+    },
+    "captured_at": "2026-12-29T00:45:36.848218+00:00"
+  },
+  "117865331131693890": {
+    "id": "117865331131693890",
+    "created_at": "2026-12-28T18:23:45.519Z",
+    "url": "https://truthsocial.com/@realDonaldTrump/117865331131693890",
+    "text": "The attack on Cuba was very popular within the United States, especially among the Hispanic Community. Emmanuel Macron, soon to be the former President of France, which has absolutely nothing to do with Cuba, and never will, was against the strike. Why would France care about something we're doing with respect to important United States Interests, in this case, 90 miles from our Border? Emmanuel should focus on the French Revolution, which seems to be taking place as we speak, not Cuba, where Cuban Americans, and Hispanics of all kinds, are dancing with joy in the streets of Miami — as they should be! The Cuban problem should have been taken care of by other Presidents years ago. Unlike Emmanuel, I take care of business, including helping Europe with Ukraine, and keeping the Strait of Hormuz OPEN, so that Europe, and many other parts of the World, continue to get more Oil than what was transported prior to the beginning of the War! President DONALD J. TRUMP",
+    "activity_type": "post",
+    "source": "cnn_historical_archive",
+    "original_account": null,
+    "media_count": 0,
+    "tier": "tier1",
+    "matched_keywords": {
+      "tier1": {
+        "war_escalation": [
+          "strike",
+          "attack",
+          "Hormuz",
+          "war"
+        ]
+      },
+      "tier2": {
+        "energy": [
+          "oil"
+        ],
+        "tech_broad": [
+          "AI"
+        ]
+      }
+    },
+    "captured_at": "2026-12-29T00:45:36.848756+00:00"
   }
 }
