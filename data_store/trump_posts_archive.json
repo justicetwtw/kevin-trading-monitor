@@ -97132,5 +97132,94 @@
       "tier2": {}
     },
     "captured_at": "2026-12-29T07:42:40.600530+00:00"
+  },
+  "117870064469828702": {
+    "id": "117870064469828702",
+    "created_at": "2026-12-29T14:27:30.527Z",
+    "url": "https://truthsocial.com/@realDonaldTrump/117870064469828702",
+    "text": "Iran is desperate to make a Deal, which will be legendary for the United States and, indeed, the World, but they're holding out based on the Democrats' constantly threatening the Republican Party with all forms of retribution and scorn. This tremendous sign of Weakness and Disunity within the U.S.A. is a \"Hope Certificate\" that will make a Deal impossible to get until that \"hope\" is GONE from their very evil minds. We are on the one yard line with Iran, their military is gone, their economy is gone, their oil is gone, their money is gone, their spirit is gone — The only thing that isn't gone is Inflation, which is now at 301%. If there was even a minor sign of Unity between the Democrats and Republicans, that War would end, IMMEDIATELY! President DONALD J. TRUMP",
+    "activity_type": "post",
+    "source": "cnn_historical_archive",
+    "original_account": null,
+    "media_count": 0,
+    "tier": "tier1",
+    "matched_keywords": {
+      "tier1": {
+        "war_escalation": [
+          "war"
+        ]
+      },
+      "tier2": {
+        "trade_general": [
+          "deal"
+        ],
+        "energy": [
+          "oil"
+        ],
+        "market_general": [
+          "economy"
+        ]
+      }
+    },
+    "captured_at": "2026-12-29T15:58:13.573084+00:00"
+  },
+  "117870040941951467": {
+    "id": "117870040941951467",
+    "created_at": "2026-12-29T14:21:31.521Z",
+    "url": "https://truthsocial.com/@realDonaldTrump/117870040941951467",
+    "text": "The final 1,400 Prisoners of War covered by the Agreement my Team negotiated in Abu Dhabi between Russia and Ukraine (700 from each side) will be exchanged and released in Belarus on December 30th and 31st, and are expected to be HOME in time for the New Year. This will complete the LARGEST Prisoner Exchange of this terrible War, made possible through the Diplomatic Efforts of the United States, and me, as your President. I want to thank President Lukashenko, of Belarus, for his assistance in hosting the Exchange, and Presidents Putin and Zelenskyy for their commitment to making this happen. Thousands of families who have endured so much will finally be reunited with their loved ones this Holiday Season. These beautiful and emotional reunions are a powerful reminder of what can be achieved through Diplomacy. Now, let's END THE WAR! The Christmas Ceasefire was another very positive step. The NEW YEAR'S CEASEFIRE will begin on December 31st at 12:01 A.M., Moscow time. I expect both sides to fully honor their agreed commitments. We will continue working to bring more people HOME, STOP THE KILLING and, ultimately, achieve a LASTING PEACE between Russia and Ukraine! President DONALD J. TRUMP",
+    "activity_type": "post",
+    "source": "cnn_historical_archive",
+    "original_account": null,
+    "media_count": 0,
+    "tier": "tier1",
+    "matched_keywords": {
+      "tier1": {
+        "war_escalation": [
+          "war"
+        ],
+        "fed_intervention": [
+          "fire"
+        ]
+      },
+      "tier2": {
+        "tech_broad": [
+          "AI"
+        ]
+      }
+    },
+    "captured_at": "2026-12-29T15:58:13.573272+00:00"
+  },
+  "117869487473543002": {
+    "id": "117869487473543002",
+    "created_at": "2026-12-29T12:00:46.263Z",
+    "url": "https://truthsocial.com/@realDonaldTrump/117869487473543002",
+    "text": "RT: https://truthsocial.com/users/realDonaldTrump/statuses/117869486558353463",
+    "activity_type": "post",
+    "source": "cnn_historical_archive",
+    "original_account": null,
+    "media_count": 0,
+    "tier": "tier3",
+    "matched_keywords": {
+      "tier1": {},
+      "tier2": {}
+    },
+    "captured_at": "2026-12-29T15:58:13.573366+00:00"
+  },
+  "117869486558353463": {
+    "id": "117869486558353463",
+    "created_at": "2026-12-29T12:00:32.299Z",
+    "url": "https://truthsocial.com/@realDonaldTrump/117869486558353463",
+    "text": "",
+    "activity_type": "post",
+    "source": "cnn_historical_archive",
+    "original_account": null,
+    "media_count": 0,
+    "tier": "tier3",
+    "matched_keywords": {
+      "tier1": {},
+      "tier2": {}
+    },
+    "captured_at": "2026-12-29T15:58:13.573381+00:00"
   }
 }
