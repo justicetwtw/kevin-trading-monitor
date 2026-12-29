@@ -62434,12 +62434,12 @@
       "post_id": "117866137126861663",
       "created_at": "2026-12-28T21:48:44.029Z",
       "source": "cnn_historical_archive",
-      "delivery_state": "pending",
-      "claimed_at": null,
+      "delivery_state": "claimed",
+      "claimed_at": "2026-12-29T00:45:54.065687+00:00",
       "resolved_at": null,
       "run_id": "52419353426",
       "workflow_attempt_id": "52419353426:1",
-      "stage_code": "captured_pending"
+      "stage_code": "claimed_before_send"
     },
     "117865331131693890": {
       "post_id": "117865331131693890",
