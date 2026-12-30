@@ -97317,5 +97317,37 @@
       "tier2": {}
     },
     "captured_at": "2026-12-29T22:00:28.735740+00:00"
+  },
+  "117873334808007853": {
+    "id": "117873334808007853",
+    "created_at": "2026-12-30T04:19:11.927Z",
+    "url": "https://truthsocial.com/@realDonaldTrump/117873334808007853",
+    "text": "RT: https://truthsocial.com/users/realDonaldTrump/statuses/117873332616341920",
+    "activity_type": "post",
+    "source": "cnn_historical_archive",
+    "original_account": null,
+    "media_count": 0,
+    "tier": "tier3",
+    "matched_keywords": {
+      "tier1": {},
+      "tier2": {}
+    },
+    "captured_at": "2026-12-30T09:44:02.825630+00:00"
+  },
+  "117873332616341920": {
+    "id": "117873332616341920",
+    "created_at": "2026-12-30T04:18:38.486Z",
+    "url": "https://truthsocial.com/@realDonaldTrump/117873332616341920",
+    "text": "",
+    "activity_type": "post",
+    "source": "cnn_historical_archive",
+    "original_account": null,
+    "media_count": 0,
+    "tier": "tier3",
+    "matched_keywords": {
+      "tier1": {},
+      "tier2": {}
+    },
+    "captured_at": "2026-12-30T09:44:02.825662+00:00"
   }
 }
