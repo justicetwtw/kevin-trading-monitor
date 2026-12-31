@@ -62676,12 +62676,12 @@
       "post_id": "117882535897213269",
       "created_at": "2026-12-31T19:19:09.408Z",
       "source": "cnn_historical_archive",
-      "delivery_state": "claimed",
+      "delivery_state": "sent",
       "claimed_at": "2026-12-31T23:29:13.241129+00:00",
-      "resolved_at": null,
+      "resolved_at": "2026-12-31T23:29:16.367817+00:00",
       "run_id": "53055409738",
       "workflow_attempt_id": "53055409738:1",
-      "stage_code": "claimed_before_send"
+      "stage_code": "resolved_sent"
     },
     "117882337545287492": {
       "post_id": "117882337545287492",
