@@ -97525,5 +97525,37 @@
       "tier2": {}
     },
     "captured_at": "2026-12-31T23:28:49.866109+00:00"
+  },
+  "117884249988458670": {
+    "id": "117884249988458670",
+    "created_at": "2027-01-01T02:35:04.363Z",
+    "url": "https://truthsocial.com/@realDonaldTrump/117884249988458670",
+    "text": "",
+    "activity_type": "post",
+    "source": "cnn_historical_archive",
+    "original_account": null,
+    "media_count": 0,
+    "tier": "tier3",
+    "matched_keywords": {
+      "tier1": {},
+      "tier2": {}
+    },
+    "captured_at": "2027-01-01T03:55:27.031792+00:00"
+  },
+  "117883591863130778": {
+    "id": "117883591863130778",
+    "created_at": "2026-12-31T23:47:42.168Z",
+    "url": "https://truthsocial.com/@realDonaldTrump/117883591863130778",
+    "text": "Today I proudly signed an Order implementing the Communist Control Act, Bipartisan Legislation enacted under President Eisenhower, to prevent extremist or seditious organizations operating inside the United States, including those of foreign origin, from illegally conspiring with the Communist Regime in Cuba or, from illegally seeking to overthrow the U.S. system of Government with Communism. President DONALD J. TRUMP",
+    "activity_type": "post",
+    "source": "cnn_historical_archive",
+    "original_account": null,
+    "media_count": 0,
+    "tier": "tier3",
+    "matched_keywords": {
+      "tier1": {},
+      "tier2": {}
+    },
+    "captured_at": "2027-01-01T03:55:27.032261+00:00"
   }
 }
