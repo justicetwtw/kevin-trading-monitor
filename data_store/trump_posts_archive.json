@@ -97557,5 +97557,37 @@
       "tier2": {}
     },
     "captured_at": "2027-01-01T03:55:27.032261+00:00"
+  },
+  "117888015452800530": {
+    "id": "117888015452800530",
+    "created_at": "2027-01-01T18:32:40.790Z",
+    "url": "https://truthsocial.com/@realDonaldTrump/117888015452800530",
+    "text": "",
+    "activity_type": "post",
+    "source": "cnn_historical_archive",
+    "original_account": null,
+    "media_count": 0,
+    "tier": "tier3",
+    "matched_keywords": {
+      "tier1": {},
+      "tier2": {}
+    },
+    "captured_at": "2027-01-01T19:21:28.509490+00:00"
+  },
+  "117887045851457218": {
+    "id": "117887045851457218",
+    "created_at": "2027-01-01T14:26:05.848Z",
+    "url": "https://truthsocial.com/@realDonaldTrump/117887045851457218",
+    "text": "HAPPY NEW YEAR, EVERYONE! The potential is GREAT, maybe GREATER THAN EVER BEFORE! Our Country is perfectly set to \"rock and roll!\" We have never been in a stronger financial position, with thousands of businesses, factories, and plants opening up all throughout the Country. If Republicans and Democrats can unify, Records will be broken. If not, lots of time will be wasted, but the World will go on. It is my Great Honor to be your President at such an important time in History. Hopefully, the next two years will turn out to be very, very special! President DONALD J. TRUMP",
+    "activity_type": "post",
+    "source": "cnn_historical_archive",
+    "original_account": null,
+    "media_count": 0,
+    "tier": "tier3",
+    "matched_keywords": {
+      "tier1": {},
+      "tier2": {}
+    },
+    "captured_at": "2027-01-01T19:21:28.510105+00:00"
   }
 }
