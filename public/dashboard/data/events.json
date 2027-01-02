@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T23:15:18.706031+08:00",
+  "generated_at": "2027-01-02T11:35:30.145422+08:00",
   "source_files": [
     "alerts_log.csv",
     "earnings_calendar.json"
@@ -89,6 +89,10 @@
         "earnings_date": "2027-01-28"
       },
       {
+        "symbol": "SNDK",
+        "earnings_date": "2027-01-28"
+      },
+      {
         "symbol": "XOM",
         "earnings_date": "2027-01-29"
       },
@@ -162,10 +166,6 @@
       },
       {
         "symbol": "VRT",
-        "earnings_date": "2027-02-10"
-      },
-      {
-        "symbol": "SNDK",
         "earnings_date": "2027-02-10"
       },
       {

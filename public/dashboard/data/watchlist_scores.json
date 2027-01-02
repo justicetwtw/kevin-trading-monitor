@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T23:15:18.568359+08:00",
+  "generated_at": "2027-01-02T11:35:29.904902+08:00",
   "source_files": [
     "layer_fundamentals_dashboard_state.json",
     "layer_macro_regime_state.json",
@@ -45,7 +45,7 @@
         "action_band": null,
         "not_a_trade_signal": true,
         "notes": [
-          "ivr=67.0 ivp=86.4 samples=162"
+          "ivr=68.0 ivp=87.1 samples=163"
         ]
       },
       {
@@ -83,7 +83,7 @@
         "action_band": null,
         "not_a_trade_signal": true,
         "notes": [
-          "ivr=68.3 ivp=49.4 samples=162"
+          "ivr=69.3 ivp=51.5 samples=163"
         ]
       },
       {
@@ -121,7 +121,7 @@
         "action_band": null,
         "not_a_trade_signal": true,
         "notes": [
-          "ivr=59.6 ivp=35.8 samples=162"
+          "ivr=60.5 ivp=36.2 samples=163"
         ]
       },
       {
@@ -159,7 +159,7 @@
         "action_band": null,
         "not_a_trade_signal": true,
         "notes": [
-          "ivr=56.1 ivp=26.5 samples=162"
+          "ivr=56.9 ivp=29.4 samples=163"
         ]
       },
       {
@@ -197,7 +197,7 @@
         "action_band": null,
         "not_a_trade_signal": true,
         "notes": [
-          "ivr=93.4 ivp=84.6 samples=162"
+          "ivr=94.8 ivp=88.3 samples=163"
         ]
       },
       {
@@ -235,7 +235,7 @@
         "action_band": null,
         "not_a_trade_signal": true,
         "notes": [
-          "ivr=89.7 ivp=98.1 samples=162"
+          "ivr=90.9 ivp=98.8 samples=163"
         ]
       },
       {
@@ -273,7 +273,7 @@
         "action_band": null,
         "not_a_trade_signal": true,
         "notes": [
-          "ivr=97.2 ivp=98.8 samples=162"
+          "ivr=98.6 ivp=98.8 samples=163"
         ]
       },
       {
@@ -311,7 +311,7 @@
         "action_band": null,
         "not_a_trade_signal": true,
         "notes": [
-          "ivr=91.0 ivp=89.5 samples=162"
+          "ivr=92.3 ivp=92.6 samples=163"
         ]
       },
       {
@@ -349,7 +349,7 @@
         "action_band": null,
         "not_a_trade_signal": true,
         "notes": [
-          "ivr=85.0 ivp=80.9 samples=162"
+          "ivr=86.2 ivp=83.4 samples=163"
         ]
       },
       {
@@ -387,7 +387,7 @@
         "action_band": null,
         "not_a_trade_signal": true,
         "notes": [
-          "ivr=86.0 ivp=63.6 samples=162"
+          "ivr=87.2 ivp=67.5 samples=163"
         ]
       },
       {
@@ -425,7 +425,7 @@
         "action_band": null,
         "not_a_trade_signal": true,
         "notes": [
-          "ivr=83.2 ivp=92.0 samples=162"
+          "ivr=84.4 ivp=92.6 samples=163"
         ]
       },
       {
@@ -463,7 +463,7 @@
         "action_band": null,
         "not_a_trade_signal": true,
         "notes": [
-          "ivr=77.0 ivp=73.4 samples=158"
+          "ivr=78.1 ivp=79.2 samples=159"
         ]
       },
       {
@@ -501,7 +501,7 @@
         "action_band": null,
         "not_a_trade_signal": true,
         "notes": [
-          "ivr=71.6 ivp=69.1 samples=162"
+          "ivr=72.7 ivp=71.8 samples=163"
         ]
       },
       {
@@ -577,7 +577,7 @@
         "action_band": null,
         "not_a_trade_signal": true,
         "notes": [
-          "ivr=77.3 ivp=29.0 samples=162"
+          "ivr=78.4 ivp=36.8 samples=163"
         ]
       },
       {
@@ -615,7 +615,7 @@
         "action_band": null,
         "not_a_trade_signal": true,
         "notes": [
-          "ivr=88.6 ivp=86.4 samples=162"
+          "ivr=89.9 ivp=91.4 samples=163"
         ]
       },
       {
@@ -653,7 +653,7 @@
         "action_band": null,
         "not_a_trade_signal": true,
         "notes": [
-          "ivr=74.5 ivp=59.9 samples=162"
+          "ivr=75.5 ivp=65.0 samples=163"
         ]
       },
       {
@@ -691,7 +691,7 @@
         "action_band": null,
         "not_a_trade_signal": true,
         "notes": [
-          "ivr=76.4 ivp=58.0 samples=162"
+          "ivr=77.5 ivp=60.7 samples=163"
         ]
       },
       {
@@ -729,7 +729,7 @@
         "action_band": null,
         "not_a_trade_signal": true,
         "notes": [
-          "ivr=62.2 ivp=50.6 samples=162"
+          "ivr=63.1 ivp=54.0 samples=163"
         ]
       },
       {
@@ -767,7 +767,7 @@
         "action_band": null,
         "not_a_trade_signal": true,
         "notes": [
-          "ivr=89.8 ivp=94.4 samples=162"
+          "ivr=91.1 ivp=96.3 samples=163"
         ]
       },
       {
@@ -805,7 +805,7 @@
         "action_band": null,
         "not_a_trade_signal": true,
         "notes": [
-          "ivr=61.2 ivp=28.4 samples=162"
+          "ivr=62.0 ivp=30.7 samples=163"
         ]
       },
       {
@@ -843,7 +843,7 @@
         "action_band": null,
         "not_a_trade_signal": true,
         "notes": [
-          "ivr=89.1 ivp=85.2 samples=162"
+          "ivr=90.3 ivp=87.7 samples=163"
         ]
       },
       {
@@ -881,7 +881,7 @@
         "action_band": null,
         "not_a_trade_signal": true,
         "notes": [
-          "ivr=66.3 ivp=26.5 samples=162"
+          "ivr=67.2 ivp=30.1 samples=163"
         ]
       },
       {
@@ -919,7 +919,7 @@
         "action_band": null,
         "not_a_trade_signal": true,
         "notes": [
-          "ivr=72.2 ivp=67.9 samples=162"
+          "ivr=73.3 ivp=71.2 samples=163"
         ]
       },
       {
@@ -957,7 +957,7 @@
         "action_band": null,
         "not_a_trade_signal": true,
         "notes": [
-          "ivr=66.2 ivp=8.6 samples=162"
+          "ivr=67.2 ivp=9.2 samples=163"
         ]
       },
       {
@@ -995,7 +995,7 @@
         "action_band": null,
         "not_a_trade_signal": true,
         "notes": [
-          "ivr=74.0 ivp=34.6 samples=162"
+          "ivr=75.1 ivp=41.1 samples=163"
         ]
       },
       {
@@ -1033,7 +1033,7 @@
         "action_band": null,
         "not_a_trade_signal": true,
         "notes": [
-          "ivr=62.6 ivp=49.4 samples=162"
+          "ivr=63.5 ivp=52.8 samples=163"
         ]
       },
       {
@@ -1071,7 +1071,7 @@
         "action_band": null,
         "not_a_trade_signal": true,
         "notes": [
-          "ivr=73.9 ivp=69.8 samples=162"
+          "ivr=75.0 ivp=69.9 samples=163"
         ]
       },
       {
@@ -1109,7 +1109,7 @@
         "action_band": null,
         "not_a_trade_signal": true,
         "notes": [
-          "ivr=66.5 ivp=63.0 samples=162"
+          "ivr=67.5 ivp=66.3 samples=163"
         ]
       },
       {
@@ -1147,7 +1147,7 @@
         "action_band": null,
         "not_a_trade_signal": true,
         "notes": [
-          "ivr=70.0 ivp=35.2 samples=162"
+          "ivr=71.0 ivp=42.9 samples=163"
         ]
       },
       {
@@ -1223,7 +1223,7 @@
         "action_band": null,
         "not_a_trade_signal": true,
         "notes": [
-          "ivr=65.2 ivp=45.1 samples=162"
+          "ivr=66.1 ivp=47.9 samples=163"
         ]
       },
       {
@@ -1337,7 +1337,7 @@
         "action_band": null,
         "not_a_trade_signal": true,
         "notes": [
-          "ivr=80.8 ivp=24.1 samples=162"
+          "ivr=81.9 ivp=27.0 samples=163"
         ]
       },
       {
@@ -1375,7 +1375,7 @@
         "action_band": null,
         "not_a_trade_signal": true,
         "notes": [
-          "ivr=85.3 ivp=73.5 samples=162"
+          "ivr=86.6 ivp=77.9 samples=163"
         ]
       },
       {
@@ -1413,7 +1413,7 @@
         "action_band": null,
         "not_a_trade_signal": true,
         "notes": [
-          "ivr=73.5 ivp=51.9 samples=162"
+          "ivr=74.5 ivp=61.3 samples=163"
         ]
       },
       {
@@ -1527,7 +1527,7 @@
         "action_band": null,
         "not_a_trade_signal": true,
         "notes": [
-          "ivr=93.4 ivp=72.8 samples=162"
+          "ivr=91.4 ivp=66.3 samples=163"
         ]
       },
       {
