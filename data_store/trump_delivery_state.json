@@ -62786,12 +62786,12 @@
       "post_id": "117891282224988113",
       "created_at": "2027-01-02T08:23:27.777Z",
       "source": "cnn_historical_archive",
-      "delivery_state": "pending",
-      "claimed_at": null,
+      "delivery_state": "claimed",
+      "claimed_at": "2027-01-02T14:32:22.989454+00:00",
       "resolved_at": null,
       "run_id": "53310941655",
       "workflow_attempt_id": "53310941655:1",
-      "stage_code": "captured_pending"
+      "stage_code": "claimed_before_send"
     }
   }
 }
