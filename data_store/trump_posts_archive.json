@@ -97647,5 +97647,33 @@
       "tier2": {}
     },
     "captured_at": "2027-01-02T00:49:39.118449+00:00"
+  },
+  "117889632457081462": {
+    "id": "117889632457081462",
+    "created_at": "2027-01-02T01:23:54.317Z",
+    "url": "https://truthsocial.com/@realDonaldTrump/117889632457081462",
+    "text": "There will be a News Conference tomorrow morning at 9 A.M., at Mar-a-Lago, where Chairman of the Joint Chiefs of Staff, General Caine, Secretary of War, Pete Hegseth, Director of the CIA, John Ratcliffe, and Director of National Intelligence, Jay Clayton, will discuss and document the so far very successful attack on the World's State Sponsor of Terror, the Islamic Republic of Iran. I will likewise attend. Thank you for your attention to this matter! President DONALD J. TRUMP",
+    "activity_type": "post",
+    "source": "cnn_historical_archive",
+    "original_account": null,
+    "media_count": 0,
+    "tier": "tier1",
+    "matched_keywords": {
+      "tier1": {
+        "company_named": [
+          "Intel"
+        ],
+        "war_escalation": [
+          "attack",
+          "war"
+        ]
+      },
+      "tier2": {
+        "tech_broad": [
+          "AI"
+        ]
+      }
+    },
+    "captured_at": "2027-01-02T07:16:31.743906+00:00"
   }
 }
