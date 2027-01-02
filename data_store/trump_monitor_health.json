@@ -1,7 +1,7 @@
 {
   "status": "healthy",
   "source": "cnn_historical_archive",
-  "latest_post_at": "2027-01-01T18:32:40.790000+00:00",
+  "latest_post_at": "2027-01-01T23:17:08.637000+00:00",
   "attempts": [
     {
       "status": "unavailable",
@@ -14,15 +14,15 @@
     },
     {
       "source": "cnn_historical_archive",
-      "raw_count": 38582,
+      "raw_count": 38584,
       "returned_count": 1000,
       "source_limit": 1000,
       "status": "healthy",
-      "latest_post_at": "2027-01-01T18:32:40.790000+00:00",
+      "latest_post_at": "2027-01-01T23:17:08.637000+00:00",
       "error": null
     }
   ],
-  "source_raw_count": 38582,
+  "source_raw_count": 38584,
   "source_returned_count": 1000,
   "source_limit": 1000,
   "source_window_bounded": true,
@@ -35,7 +35,7 @@
   "delivered_count": 2,
   "delivery_status": "delivery_ambiguous",
   "delivery_requires_all_recipients": true,
-  "checked_at": "2027-01-01T19:21:51.774712+00:00",
+  "checked_at": "2027-01-02T00:50:04.923986+00:00",
   "capture_policy": "all_posts_replies_retruths_after_capture_checkpoint",
   "keyword_policy": "tier_is_metadata_and_notification_urgency_only",
   "source_completeness_verified": false,
@@ -58,10 +58,10 @@
   "delivery_failed_backlog_count": 0,
   "delivery_archive_missing_failed_count": 0,
   "delivery_ledger_counts": {
+    "claimed": 14,
+    "sent": 5882,
     "ambiguous": 3,
     "pending": 0,
-    "failed": 0,
-    "sent": 5880,
-    "claimed": 14
+    "failed": 0
   }
 }
