@@ -97675,5 +97675,21 @@
       }
     },
     "captured_at": "2027-01-02T07:16:31.743906+00:00"
+  },
+  "117891282224988113": {
+    "id": "117891282224988113",
+    "created_at": "2027-01-02T08:23:27.777Z",
+    "url": "https://truthsocial.com/@realDonaldTrump/117891282224988113",
+    "text": "",
+    "activity_type": "post",
+    "source": "cnn_historical_archive",
+    "original_account": null,
+    "media_count": 0,
+    "tier": "tier3",
+    "matched_keywords": {
+      "tier1": {},
+      "tier2": {}
+    },
+    "captured_at": "2027-01-02T14:32:12.104354+00:00"
   }
 }
